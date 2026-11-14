@@ -1,0 +1,332 @@
+{
+  "site": {
+    "name": "Oussama Zligui",
+    "title": "IT Infrastructure | Systems & Networks | Cybersecurity",
+    "description": "Portfolio professionnel d'Oussama Zligui — Technicien Spécialisé en Infrastructure Digitale, spécialisé en réseaux, systèmes et cybersécurité. Basé à Marrakech, Maroc.",
+    "keywords": "IT Infrastructure, Réseaux, Cybersécurité, Systems Administration, Linux, Windows Server, pfSense, Wazuh, VPN, Monitoring"
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "education": "Formation",
+    "experience": "Expérience",
+    "skills": "Compétences",
+    "certifications": "Certifications",
+    "projects": "Projets",
+    "contact": "Contact"
+  },
+  "lang": {
+    "fr": "FR",
+    "en": "EN",
+    "current": "Français",
+    "switch": "English"
+  },
+  "hero": {
+    "badge": "Technicien Spécialisé — Infrastructure Digitale",
+    "name": "Oussama Zligui",
+    "role": "IT Infrastructure | Réseaux | Cybersécurité",
+    "description": "Technicien Spécialisé en Infrastructure Digitale (Option Systèmes et Réseaux) passionné par l'administration systèmes, la sécurité réseau et l'automatisation. Actuellement en 3ème année de Cycle Ingénierie à l'EMSI.",
+    "ctaPrimary": "Voir mes projets",
+    "ctaSecondary": "Me contacter",
+    "stats": [
+      { "value": "3", "label": "Stages" },
+      { "value": "3", "label": "Projets" },
+      { "value": "4", "label": "Certifications" },
+      { "value": "2", "label": "Langues" }
+    ]
+  },
+  "about": {
+    "title": "À propos de moi",
+    "subtitle": "Profil technique et qualités professionnelles",
+    "profile": "Technicien Spécialisé en Infrastructure Digitale (Option Systèmes et Réseaux) diplômé de l'ISTA NTIC Marrakech (OFPPT). Actuellement en 3ème année du Cycle Ingénierie Informatique et Réseaux à l'EMSI avec une orientation prévue vers la Cybersécurité.\n\nMon parcours combine une solide formation académique avec une expérience pratique acquise lors de stages en entreprise et en laboratoire académique. Je suis passionné par l'architecture réseau, la sécurité défensive, l'automatisation d'infrastructure et le monitoring proactif.",
+    "qualities": {
+      "title": "Qualités professionnelles",
+      "items": [
+        { "name": "Analyse", "description": "Capacité à décomposer des problèmes complexes et identifier les causes racines" },
+        { "name": "Organisation", "description": "Gestion rigoureuse des tâches, documentation et priorisation" },
+        { "name": "Autonomie", "description": "Apprentissage continu et résolution de problèmes en indépendance" },
+        { "name": "Travail en équipe", "description": "Communication technique claire et collaboration efficace" },
+        { "name": "Curiosité", "description": "Veille technologique constante et exploration de nouvelles solutions" }
+      ]
+    },
+    "languages": {
+      "title": "Langues",
+      "items": [
+        { "name": "Français", "level": "Courant" },
+        { "name": "Arabe", "level": "Langue maternelle" },
+        { "name": "English", "level": "Technique" }
+      ]
+    }
+  },
+  "education": {
+    "title": "Parcours académique",
+    "subtitle": "De la formation initiale à la spécialisation",
+    "items": [
+      {
+        "period": "2025–2026",
+        "title": "Technicien Spécialisé en Infrastructure Digitale",
+        "subtitle": "Option : Systèmes et Réseaux",
+        "institution": "OFPPT — ISTA NTIC Marrakech",
+        "location": "Marrakech, Maroc",
+        "status": "Terminé",
+        "details": [
+          "Administration Windows Server 2016/2019 et Active Directory",
+          "Administration Linux (Ubuntu, CentOS) et services réseau",
+          "Virtualisation VMware, Hyper-V, VirtualBox, Proxmox VE",
+          "Réseaux : VLAN, Routage, NAT, ACL, DNS, DHCP, VPN IPsec",
+          "Sécurité : pfSense, Wazuh SIEM, supervision, analyse de logs"
+        ]
+      },
+      {
+        "period": "2024–Présent",
+        "title": "Cycle Ingénierie Informatique et Réseaux",
+        "subtitle": "3ème année — En cours",
+        "institution": "EMSI — École Marocaine des Sciences de l'Ingénieur",
+        "location": "Marrakech, Maroc",
+        "status": "En cours",
+        "details": [
+          "Approfondissement architectures réseaux et systèmes distribués",
+          "Cybersécurité : orientation prévue (non confirmée)",
+          "Projets d'infrastructure et de sécurité appliqués",
+          "Méthodologies de développement et gestion de projet"
+        ]
+      },
+      {
+        "period": "2024",
+        "title": "Baccalauréat Scientifique",
+        "subtitle": "Sciences Physiques",
+        "institution": "IBN Khaldoun",
+        "location": "Marrakech, Maroc",
+        "status": "Obtenu",
+        "details": [
+          "Spécialisation Sciences Physiques",
+          "Bases solides en mathématiques et physique",
+          "Introduction à l'informatique et à la programmation"
+        ]
+      }
+    ]
+  },
+  "experience": {
+    "title": "Expérience professionnelle",
+    "subtitle": "Stages en entreprise et laboratoire académique",
+    "companyInternships": {
+      "title": "Stages en entreprise",
+      "items": [
+        {
+          "period": "Avril 2026",
+          "title": "Stage PFE — Supervision et Sécurisation d'un Réseau d'Entreprise",
+          "company": "PROPRIM",
+          "location": "Marrakech, Maroc",
+          "details": [
+            "Conception et déploiement d'une infrastructure réseau virtualisée sous VMware",
+            "Configuration de pfSense (Firewall, NAT, DNS, DHCP et VPN IPsec)",
+            "Segmentation du réseau et mise en œuvre des règles de contrôle d'accès",
+            "Déploiement et administration de la plateforme Wazuh (SIEM)",
+            "Déploiement d'agents Windows et Linux",
+            "Centralisation et analyse des logs systèmes et événements de sécurité"
+          ]
+        },
+        {
+          "period": "Août 2025 – Septembre 2025",
+          "title": "Stage — Administration Systèmes Windows",
+          "company": "WINSERVICE",
+          "location": "Marrakech, Maroc",
+          "details": [
+            "Administration d'Active Directory (utilisateurs, groupes, OU)",
+            "Gestion des GPO, permissions et droits d'accès",
+            "Configuration et administration DNS et DHCP"
+          ]
+        },
+        {
+          "period": "Juillet 2025",
+          "title": "Stage — Réseaux & Infrastructure",
+          "company": "GENIPOLYSERVICE",
+          "location": "Marrakech, Maroc",
+          "details": [
+            "Câblage réseau RJ45 et organisation des panneaux de brassage",
+            "Installation et configuration de caméras Hikvision",
+            "Maintenance et dépannage des équipements réseau"
+          ]
+        }
+      ]
+    },
+    "academicLab": {
+      "title": "Laboratoire académique",
+      "items": [
+        {
+          "period": "2025",
+          "title": "Technicien Réseaux & Systèmes",
+          "company": "Laboratoire Académique",
+          "location": "Marrakech, Maroc",
+          "details": [
+            "Configuration de réseaux LAN/VLAN et services DNS, DHCP",
+            "Administration Windows Server et Linux",
+            "Virtualisation sous VMware et VirtualBox"
+          ]
+        }
+      ]
+    }
+  },
+  "skills": {
+    "title": "Compétences techniques",
+    "subtitle": "Technologies et outils maîtrisés",
+    "categories": [
+      {
+        "name": "Réseaux",
+        "icon": "🌐",
+        "tags": ["TCP/IP", "VLAN", "Routage", "NAT", "ACL", "DNS", "DHCP", "Switching", "VPN IPsec"]
+      },
+      {
+        "name": "Systèmes",
+        "icon": "🖥️",
+        "tags": ["Windows Server 2016/2019", "Active Directory", "Linux (Ubuntu, CentOS)"]
+      },
+      {
+        "name": "Virtualisation",
+        "icon": "☁️",
+        "tags": ["VMware Workstation", "Hyper-V", "Proxmox VE", "VirtualBox"]
+      },
+      {
+        "name": "Sécurité",
+        "icon": "🔒",
+        "tags": ["pfSense Firewall", "Wazuh SIEM", "Analyse des logs", "Contrôle d'accès", "Supervision réseau"]
+      },
+      {
+        "name": "Outils",
+        "icon": "🛠️",
+        "tags": ["Wireshark", "Nmap", "Packet Tracer", "EVE-NG", "GNS3"]
+      }
+    ]
+  },
+  "certifications": {
+    "title": "Certifications",
+    "subtitle": "Certifications Cisco validées",
+    "items": [
+      {
+        "name": "Introduction to Cybersecurity",
+        "issuer": "Cisco",
+        "icon": "🛡️"
+      },
+      {
+        "name": "Networking Basics",
+        "issuer": "Cisco",
+        "icon": "🌐"
+      },
+      {
+        "name": "Linux Unhatched",
+        "issuer": "Cisco",
+        "icon": "🐧"
+      },
+      {
+        "name": "Computer Hardware Basics",
+        "issuer": "Cisco",
+        "icon": "💻"
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projets",
+    "subtitle": "Projets d'infrastructure, sécurité et monitoring",
+    "items": [
+      {
+        "id": "autonomous-soc",
+        "title": "Autonomous SOC (Apex Predator)",
+        "tagline": "Laboratoire de cybersécurité : segmentation, monitoring centralisé, threat intelligence et réponse automatisée",
+        "badge": null,
+        "challenge": "Concevoir un laboratoire SOC complet intégrant pare-feu, SIEM, threat intelligence et automatisation pour simuler un environnement de détection et réponse aux menaces en conditions réelles.",
+        "architecture": "Infrastructure segmentée avec pfSense en pare-feu frontal, Wazuh pour la collecte et corrélation d'événements, MISP pour le partage de threat intelligence, Elasticsearch/Kibana pour la visualisation et l'analyse, Suricata pour l'IDS/IPS réseau, le tout orchestré par des scripts Python d'automatisation.",
+        "tech": ["pfSense", "Wazuh", "MISP", "Elasticsearch", "Kibana", "Suricata", "Python"],
+        "role": "Conception, déploiement, configuration et automatisation de l'ensemble de la chaîne",
+        "links": {
+          "github": "",
+          "demo": "",
+          "writeup": ""
+        }
+      },
+      {
+        "id": "wireguard-vpn",
+        "title": "WireGuard VPN Monitoring",
+        "tagline": "PFE : Solution de supervision et sécurisation d'un réseau d'entreprise avec VPN WireGuard sur Azure",
+        "badge": null,
+        "challenge": "Mettre en place une infrastructure VPN moderne, performante et supervisée pour l'accès sécurisé aux ressources d'entreprise, avec observabilité complète.",
+        "architecture": "Déploiement de WireGuard sur Microsoft Azure avec conteneurisation Docker. Supervision via Prometheus pour la collecte de métriques et Grafana pour la visualisation et l'alerting. Architecture modulaire permettant l'extensibilité et la maintenance.",
+        "tech": ["WireGuard", "Microsoft Azure", "Docker", "Prometheus", "Grafana"],
+        "role": "Architecture, déploiement, configuration VPN, mise en place monitoring et alerting",
+        "links": {
+          "github": "",
+          "demo": "",
+          "writeup": ""
+        }
+      },
+      {
+        "id": "infraguard",
+        "title": "InfraGuard",
+        "tagline": "Concept de monitoring d'infrastructure IT pour PME marocaines",
+        "badge": "Concept / En développement",
+        "challenge": "Proposer une solution de supervision d'infrastructure adaptée aux besoins et contraintes budgétaires des PME au Maroc, combinant simplicité de déploiement et couverture fonctionnelle essentielle.",
+        "architecture": "Approche modulaire basée sur des outils open-source conteneurisés pour surveiller la santé réseau, serveurs, services critiques et sécurité de base. Tableaux de bord unifiés, alerting multi-canal, déploiement simplifié.",
+        "tech": ["Monitoring", "Open Source", "Containerisation", "Alerting", "Dashboarding"],
+        "role": "Conception du concept, architecture technique, définition du périmètre fonctionnel",
+        "links": {
+          "github": "",
+          "demo": "",
+          "writeup": ""
+        }
+      }
+    ]
+  },
+  "contact": {
+    "title": "Me contacter",
+    "subtitle": "Disponible pour des opportunités en infrastructure, réseaux et cybersécurité",
+    "description": "Vous avez un projet, une question ou une opportunité ? N'hésitez pas à me contacter par email ou via mes réseaux professionnels.",
+    "email": "zliguioussama@gmail.com",
+    "phone": "+212 6 40 75 71 03",
+    "location": "Marrakech, Maroc",
+    "linkedin": "https://linkedin.com/in/ousama-zligui",
+    "github": "https://github.com/zligui",
+    "methods": [
+      {
+        "label": "Email",
+        "value": "zliguioussama@gmail.com",
+        "icon": "📧",
+        "href": "mailto:zliguioussama@gmail.com"
+      },
+      {
+        "label": "LinkedIn",
+        "value": "linkedin.com/in/ousama-zligui",
+        "icon": "💼",
+        "href": "https://linkedin.com/in/ousama-zligui"
+      },
+      {
+        "label": "GitHub",
+        "value": "github.com/zligui",
+        "icon": "💻",
+        "href": "https://github.com/zligui"
+      },
+      {
+        "label": "Localisation",
+        "value": "Marrakech, Maroc",
+        "icon": "📍",
+        "href": ""
+      }
+    ]
+  },
+  "footer": {
+    "copyright": "© {year} Oussama Zligui. Tous droits réservés.",
+    "madeWith": "Développé avec HTML, CSS & JavaScript vanilla",
+    "links": {
+      "privacy": "Confidentialité",
+      "terms": "Conditions"
+    }
+  },
+  "common": {
+    "readMore": "Lire la suite",
+    "viewProject": "Voir le projet",
+    "backToProjects": "← Retour aux projets",
+    "backToHome": "← Retour à l'accueil",
+    "loading": "Chargement...",
+    "error": "Une erreur est survenue",
+    "notFound": "Page non trouvée",
+    "goHome": "Retour à l'accueil"
+  }
+}

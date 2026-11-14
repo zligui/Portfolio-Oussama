@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projet WireGuard VPN Monitoring (PFE) — Solution de supervision et sécurisation d'un réseau d'entreprise avec VPN WireGuard sur Azure, Docker, Prometheus, Grafana.">
+  <meta name="keywords" content="WireGuard, VPN, Microsoft Azure, Docker, Prometheus, Grafana, Monitoring, PFE, Sécurisation réseau, Supervision">
+  <meta name="author" content="Oussama Zligui">
+  <meta name="robots" content="index, follow">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="WireGuard VPN Monitoring | Oussama Zligui">
+  <meta property="og:description" content="PFE : Infrastructure VPN moderne, performante et supervisée pour l'accès sécurisé aux ressources d'entreprise.">
+  <meta property="og:image" content="../assets/images/og-image.svg">
+  <meta property="og:url" content="https://zligui.github.io/Portfolio-Oussama/projects/wireguard-vpn.html">
+
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+  <link rel="icon" type="image/x-icon" href="../assets/images/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" media="print" onload="this.media='all'">
+
+  <link rel="stylesheet" href="../assets/css/variables.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/themes.css">
+  <link rel="stylesheet" href="../assets/css/pages/project-detail.css">
+
+  <title>WireGuard VPN Monitoring | Oussama Zligui</title>
+</head>
+<body>
+  <a href="#main" class="skip-link" data-i18n="common.skipLink">Aller au contenu principal</a>
+
+  <header class="header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="logo" aria-label="Oussama Zligui - Accueil">
+        <span class="logo-mark" aria-hidden="true">OZ</span>
+        <span class="logo-text" data-i18n="site.name">Oussama Zligui</span>
+      </a>
+
+      <nav class="nav" role="navigation" aria-label="Navigation principale">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Ouvrir le menu">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+
+        <ul class="nav-list" id="nav-menu" role="menubar">
+          <li role="none"><a href="../index.html" class="nav-link" data-i18n="nav.home" role="menuitem">Accueil</a></li>
+          <li role="none"><a href="../about.html" class="nav-link" data-i18n="nav.about" role="menuitem">À propos</a></li>
+          <li role="none"><a href="../education.html" class="nav-link" data-i18n="nav.education" role="menuitem">Formation</a></li>
+          <li role="none"><a href="../experience.html" class="nav-link" data-i18n="nav.experience" role="menuitem">Expérience</a></li>
+          <li role="none"><a href="../skills.html" class="nav-link" data-i18n="nav.skills" role="menuitem">Compétences</a></li>
+          <li role="none"><a href="../certifications.html" class="nav-link" data-i18n="nav.certifications" role="menuitem">Certifications</a></li>
+          <li role="none"><a href="../projects/" class="nav-link" data-i18n="nav.projects" role="menuitem">Projets</a></li>
+          <li role="none"><a href="../contact.html" class="nav-link" data-i18n="nav.contact" role="menuitem">Contact</a></li>
+
+          <li role="none">
+            <div class="lang-toggle" role="group" aria-label="Sélection de la langue">
+              <button id="lang-fr" class="lang-btn" data-lang="fr" role="menuitemradio" aria-pressed="true" data-i18n="lang.fr">FR</button>
+              <button id="lang-en" class="lang-btn" data-lang="en" role="menuitemradio" aria-pressed="false" data-i18n="lang.en">EN</button>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" role="main">
+    <!-- Project Header -->
+    <section class="page-header" aria-labelledby="project-title">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane">
+          <a href="../index.html" data-i18n="nav.home">Accueil</a>
+          <span class="breadcrumb-separator" aria-hidden="true">/</span>
+          <a href="../projects/" data-i18n="nav.projects">Projets</a>
+          <span class="breadcrumb-separator" aria-hidden="true">/</span>
+          <span class="breadcrumb-current" id="project-title-breadcrumb">WireGuard VPN Monitoring</span>
+        </nav>
+        <h1 id="project-title" class="page-header-title reveal" data-i18n="projects.items.1.title">WireGuard VPN Monitoring</h1>
+        <p class="page-header-subtitle reveal" id="project-tagline" data-i18n="projects.items.1.tagline">PFE : Solution de supervision et sécurisation d'un réseau d'entreprise avec VPN WireGuard sur Azure</p>
+      </div>
+    </section>
+
+    <!-- Project Hero Image -->
+    <section class="section" aria-labelledby="architecture-title">
+      <div class="container">
+        <div class="project-hero-image reveal" id="project-hero">
+          <!-- Injected by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Challenge & Architecture -->
+    <section class="section" aria-labelledby="challenge-title">
+      <div class="container">
+        <div class="two-col">
+          <article class="content-block reveal">
+            <h2 id="challenge-title" class="section-title" style="text-align: left; margin-bottom: var(--space-lg);" data-i18n="projects.items.1.challengeLabel">Défi</h2>
+            <div class="project-text" id="project-challenge" data-i18n="projects.items.1.challenge">
+              Mettre en place une infrastructure VPN moderne, performante et supervisée pour l'accès sécurisé aux ressources d'entreprise, avec observabilité complète.
+            </div>
+          </article>
+
+          <article class="content-block reveal">
+            <h2 id="architecture-title" class="section-title" style="text-align: left; margin-bottom: var(--space-lg);" data-i18n="projects.items.1.architectureLabel">Architecture</h2>
+            <div class="project-text" id="project-architecture" data-i18n="projects.items.1.architecture">
+              Déploiement de WireGuard sur Microsoft Azure avec conteneurisation Docker. Supervision via Prometheus pour la collecte de métriques et Grafana pour la visualisation et l'alerting. Architecture modulaire permettant l'extensibilité et la maintenance.
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack & Role -->
+    <section class="section section-alt" aria-labelledby="tech-title">
+      <div class="container">
+        <div class="two-col">
+          <article class="content-block reveal">
+            <h2 id="tech-title" class="section-title" style="text-align: left; margin-bottom: var(--space-lg);" data-i18n="projects.items.1.techLabel">Stack technique</h2>
+            <div class="skill-tags" id="project-tech" role="list" aria-label="Technologies utilisées">
+              <!-- Injected by JS -->
+            </div>
+          </article>
+
+          <article class="content-block reveal">
+            <h2 id="role-title" class="section-title" style="text-align: left; margin-bottom: var(--space-lg);" data-i18n="projects.items.1.roleLabel">Mon rôle</h2>
+            <div class="project-text" id="project-role" data-i18n="projects.items.1.role">
+              Architecture, déploiement, configuration VPN, mise en place monitoring et alerting
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Navigation -->
+    <section class="section" aria-labelledby="nav-title">
+      <div class="container">
+        <div class="flex justify-between gap-md" style="flex-wrap: wrap;">
+          <a href="../projects/autonomous-soc.html" class="btn btn-secondary" data-i18n="common.prevProject">← Projet précédent</a>
+          <a href="../projects/" class="btn btn-secondary" data-i18n="common.backToProjects">← Retour aux projets</a>
+          <a href="../projects/infraguard.html" class="btn btn-primary" data-i18n="common.nextProject">Projet suivant →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="footer-logo logo" aria-label="Oussama Zligui - Accueil">
+            <span class="logo-mark" aria-hidden="true">OZ</span>
+            <span class="logo-text" data-i18n="site.name">Oussama Zligui</span>
+          </a>
+          <p class="footer-description" data-i18n="site.description">
+            Technicien Spécialisé en Infrastructure Digitale — Réseaux, Systèmes, Cybersécurité.
+          </p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Navigation">
+          <h3 class="footer-title" data-i18n="nav.home">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html" data-i18n="nav.home">Accueil</a></li>
+            <li><a href="../about.html" data-i18n="nav.about">À propos</a></li>
+            <li><a href="../education.html" data-i18n="nav.education">Formation</a></li>
+            <li><a href="../experience.html" data-i18n="nav.experience">Expérience</a></li>
+            <li><a href="../skills.html" data-i18n="nav.skills">Compétences</a></li>
+            <li><a href="../certifications.html" data-i18n="nav.certifications">Certifications</a></li>
+            <li><a href="../projects/" data-i18n="nav.projects">Projets</a></li>
+            <li><a href="../contact.html" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-nav" aria-label="Ressources">
+          <h3 class="footer-title">Ressources</h3>
+          <ul class="footer-links">
+            <li><a href="../assets/data/content.fr.json">Contenu FR (JSON)</a></li>
+            <li><a href="../assets/data/content.en.json">Contenu EN (JSON)</a></li>
+            <li><a href="https://github.com/zligui" target="_blank" rel="noopener">GitHub Repository</a></li>
+            <li><a href="../sitemap.xml">Plan du site</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-contact">
+          <h3 class="footer-title" data-i18n="contact.methods.0.label">Contact</h3>
+          <ul class="footer-links">
+            <li><a href="mailto:zliguioussama@gmail.com">📧 zliguioussama@gmail.com</a></li>
+            <li><a href="https://linkedin.com/in/ousama-zligui" target="_blank" rel="noopener">💼 LinkedIn</a></li>
+            <li><a href="https://github.com/zligui" target="_blank" rel="noopener">💻 GitHub</a></li>
+            <li><span>📍 Marrakech, Maroc</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright" data-i18n="footer.copyright">© 2025 Oussama Zligui. Tous droits réservés.</p>
+        <p class="footer-made" data-i18n="footer.madeWith">Développé avec HTML, CSS & JavaScript vanilla</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/language.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/intersection.js"></script>
+  <script src="../assets/js/pages/project-detail.js"></script>
+</body>
+</html>

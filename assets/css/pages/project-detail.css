@@ -1,0 +1,88 @@
+/* ========================================
+   PROJECT DETAIL PAGE STYLES
+   ======================================== */
+
+/* ---- Project Hero Image ---- */
+.project-hero-image {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  background: var(--color-bg-secondary);
+  box-shadow: var(--shadow-lg);
+}
+
+.project-hero-image svg,
+.project-hero-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ---- Project Text ---- */
+.project-text {
+  line-height: var(--line-height-relaxed);
+  color: var(--color-text-muted);
+}
+
+.project-text p {
+  margin-bottom: var(--space-md);
+}
+
+.project-text p:last-child {
+  margin-bottom: 0;
+}
+
+/* ---- Tech Tags in Detail ---- */
+#project-tech .tech-tag {
+  font-size: var(--font-size-sm);
+  padding: var(--space-sm) var(--space-md);
+}
+
+#project-tech .tech-tag:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+
+/* ---- Content Block Enhancements ---- */
+.content-block {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  transition: all var(--transition-base);
+}
+
+.content-block:hover {
+  border-color: var(--color-border-light);
+  box-shadow: var(--shadow-md);
+}
+
+/* ---- Navigation Buttons ---- */
+.section .flex.justify-between .btn {
+  flex: 1;
+  min-width: 200px;
+}
+
+@media (max-width: 640px) {
+  .section .flex.justify-between {
+    flex-direction: column;
+  }
+
+  .section .flex.justify-between .btn {
+    width: 100%;
+    min-width: auto;
+  }
+}
+
+/* ---- Breadcrumb Current ---- */
+.breadcrumb-current {
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text);
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 900px) {
+  .two-col {
+    grid-template-columns: 1fr;
+  }
+}

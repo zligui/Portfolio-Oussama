@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="À propos d'Oussama Zligui — Technicien Spécialisé en Infrastructure Digitale, profil technique, qualités professionnelles et langues.">
+  <meta name="keywords" content="Oussama Zligui, IT Infrastructure, Réseaux, Cybersécurité, Profil, Qualités, Langues">
+  <meta name="author" content="Oussama Zligui">
+  <meta name="robots" content="index, follow">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="À propos | Oussama Zligui">
+  <meta property="og:description" content="Technicien Spécialisé en Infrastructure Digitale — Profil technique, qualités professionnelles et langues.">
+  <meta property="og:image" content="./assets/images/og-image.svg">
+  <meta property="og:url" content="https://zligui.github.io/Portfolio-Oussama/about.html">
+
+  <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg">
+  <link rel="icon" type="image/x-icon" href="./assets/images/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" media="print" onload="this.media='all'">
+
+  <link rel="stylesheet" href="./assets/css/variables.css">
+  <link rel="stylesheet" href="./assets/css/base.css">
+  <link rel="stylesheet" href="./assets/css/components.css">
+  <link rel="stylesheet" href="./assets/css/layout.css">
+  <link rel="stylesheet" href="./assets/css/themes.css">
+  <link rel="stylesheet" href="./assets/css/pages/about.css">
+
+  <title>À propos | Oussama Zligui</title>
+</head>
+<body>
+  <a href="#main" class="skip-link" data-i18n="common.skipLink">Aller au contenu principal</a>
+
+  <header class="header" role="banner">
+    <div class="header-inner">
+      <a href="./index.html" class="logo" aria-label="Oussama Zligui - Accueil">
+        <span class="logo-mark" aria-hidden="true">OZ</span>
+        <span class="logo-text" data-i18n="site.name">Oussama Zligui</span>
+      </a>
+
+      <nav class="nav" role="navigation" aria-label="Navigation principale">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Ouvrir le menu">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+
+        <ul class="nav-list" id="nav-menu" role="menubar">
+          <li role="none"><a href="./index.html" class="nav-link" data-i18n="nav.home" role="menuitem">Accueil</a></li>
+          <li role="none"><a href="./about.html" class="nav-link active" data-i18n="nav.about" role="menuitem" aria-current="page">À propos</a></li>
+          <li role="none"><a href="./education.html" class="nav-link" data-i18n="nav.education" role="menuitem">Formation</a></li>
+          <li role="none"><a href="./experience.html" class="nav-link" data-i18n="nav.experience" role="menuitem">Expérience</a></li>
+          <li role="none"><a href="./skills.html" class="nav-link" data-i18n="nav.skills" role="menuitem">Compétences</a></li>
+          <li role="none"><a href="./certifications.html" class="nav-link" data-i18n="nav.certifications" role="menuitem">Certifications</a></li>
+          <li role="none"><a href="./projects/" class="nav-link" data-i18n="nav.projects" role="menuitem">Projets</a></li>
+          <li role="none"><a href="./contact.html" class="nav-link" data-i18n="nav.contact" role="menuitem">Contact</a></li>
+
+          <li role="none">
+            <div class="lang-toggle" role="group" aria-label="Sélection de la langue">
+              <button id="lang-fr" class="lang-btn" data-lang="fr" role="menuitemradio" aria-pressed="true" data-i18n="lang.fr">FR</button>
+              <button id="lang-en" class="lang-btn" data-lang="en" role="menuitemradio" aria-pressed="false" data-i18n="lang.en">EN</button>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" role="main">
+    <!-- Page Header -->
+    <section class="page-header" aria-labelledby="page-title">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane">
+          <a href="./index.html" data-i18n="nav.home">Accueil</a>
+          <span class="breadcrumb-separator" aria-hidden="true">/</span>
+          <span class="breadcrumb-current" data-i18n="nav.about">À propos</span>
+        </nav>
+        <h1 id="page-title" class="page-header-title reveal" data-i18n="about.title">À propos de moi</h1>
+        <p class="page-header-subtitle reveal" data-i18n="about.subtitle">Profil technique et qualités professionnelles</p>
+      </div>
+    </section>
+
+    <!-- Profile Section -->
+    <section class="section" aria-labelledby="profile-title">
+      <div class="container">
+        <div class="two-col">
+          <div class="reveal">
+            <div class="media">
+              <div class="media-figure">
+                <div class="profile-illustration" aria-hidden="true">
+                  <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" width="200" height="200">
+                    <defs>
+                      <linearGradient id="profileGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" style="stop-color:#00d4ff"/>
+                        <stop offset="100%" style="stop-color:#00ff88"/>
+                      </linearGradient>
+                    </defs>
+                    <circle cx="100" cy="100" r="95" fill="none" stroke="url(#profileGrad)" stroke-width="3" opacity="0.3"/>
+                    <circle cx="100" cy="75" r="35" fill="none" stroke="url(#profileGrad)" stroke-width="2"/>
+                    <ellipse cx="100" cy="170" rx="55" ry="40" fill="none" stroke="url(#profileGrad)" stroke-width="2"/>
+                    <circle cx="85" cy="70" r="4" fill="#00d4ff"/>
+                    <circle cx="115" cy="70" r="4" fill="#00d4ff"/>
+                    <path d="M 75 100 Q 100 115 125 100" fill="none" stroke="#00d4ff" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                </div>
+              </div>
+              <div class="media-body">
+                <h2 id="profile-title" class="section-title" style="text-align: left; margin-bottom: var(--space-md);" data-i18n="about.profileTitle">Profil technique</h2>
+                <div class="profile-text" data-i18n-html="about.profile">
+                  Technicien Spécialisé en Infrastructure Digitale (Option Systèmes et Réseaux) diplômé de l'ISTA NTIC Marrakech (OFPPT). Actuellement en 3ème année du Cycle Ingénierie Informatique et Réseaux à l'EMSI avec une orientation prévue vers la Cybersécurité.
+
+                  Mon parcours combine une solide formation académique avec une expérience pratique acquise lors de stages en entreprise et en laboratoire académique. Je suis passionné par l'architecture réseau, la sécurité défensive, l'automatisation d'infrastructure et le monitoring proactif.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <!-- Qualities -->
+            <section aria-labelledby="qualities-title" style="margin-bottom: var(--space-2xl);">
+              <h2 id="qualities-title" class="section-title" style="text-align: left; margin-bottom: var(--space-lg);" data-i18n="about.qualities.title">Qualités professionnelles</h2>
+              <div class="grid grid-2" id="qualities-grid" role="list">
+                <!-- Injected by JS -->
+              </div>
+            </section>
+
+            <!-- Languages -->
+            <section aria-labelledby="languages-title">
+              <h2 id="languages-title" class="section-title" style="text-align: left; margin-bottom: var(--space-lg);" data-i18n="about.languages.title">Langues</h2>
+              <div class="list-layout" id="languages-list" role="list">
+                <!-- Injected by JS -->
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Current Status -->
+    <section class="section section-alt" aria-labelledby="status-title">
+      <div class="container">
+        <div class="content-block reveal">
+          <div class="flex items-center gap-md" style="flex-wrap: wrap;">
+            <div class="status-indicator" aria-hidden="true">
+              <span class="status-dot"></span>
+            </div>
+            <div>
+              <h2 id="status-title" class="section-title" style="text-align: left; margin: 0; font-size: var(--font-size-xl);" data-i18n="about.currentStatus">Statut actuel</h2>
+              <p style="margin: var(--space-xs) 0 0; color: var(--color-text-muted);" data-i18n="about.currentStatusDesc">
+                Étudiant en 3ème année Cycle Ingénierie (EMSI) — Recherche d'opportunités (Stage / Alternance / CDI) en Infrastructure, Réseaux & Cybersécurité
+              </p>
+            </div>
+            <div style="margin-left: auto;">
+              <a href="./contact.html" class="btn btn-primary" data-i18n="contact.cta">Me contacter</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="./index.html" class="footer-logo logo" aria-label="Oussama Zligui - Accueil">
+            <span class="logo-mark" aria-hidden="true">OZ</span>
+            <span class="logo-text" data-i18n="site.name">Oussama Zligui</span>
+          </a>
+          <p class="footer-description" data-i18n="site.description">
+            Technicien Spécialisé en Infrastructure Digitale — Réseaux, Systèmes, Cybersécurité.
+          </p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Navigation">
+          <h3 class="footer-title" data-i18n="nav.home">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="./index.html" data-i18n="nav.home">Accueil</a></li>
+            <li><a href="./about.html" data-i18n="nav.about">À propos</a></li>
+            <li><a href="./education.html" data-i18n="nav.education">Formation</a></li>
+            <li><a href="./experience.html" data-i18n="nav.experience">Expérience</a></li>
+            <li><a href="./skills.html" data-i18n="nav.skills">Compétences</a></li>
+            <li><a href="./certifications.html" data-i18n="nav.certifications">Certifications</a></li>
+            <li><a href="./projects/" data-i18n="nav.projects">Projets</a></li>
+            <li><a href="./contact.html" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-nav" aria-label="Ressources">
+          <h3 class="footer-title">Ressources</h3>
+          <ul class="footer-links">
+            <li><a href="./assets/data/content.fr.json">Contenu FR (JSON)</a></li>
+            <li><a href="./assets/data/content.en.json">Contenu EN (JSON)</a></li>
+            <li><a href="https://github.com/zligui" target="_blank" rel="noopener">GitHub Repository</a></li>
+            <li><a href="./sitemap.xml">Plan du site</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-contact">
+          <h3 class="footer-title" data-i18n="contact.methods.0.label">Contact</h3>
+          <ul class="footer-links">
+            <li><a href="mailto:zliguioussama@gmail.com">📧 zliguioussama@gmail.com</a></li>
+            <li><a href="https://linkedin.com/in/ousama-zligui" target="_blank" rel="noopener">💼 LinkedIn</a></li>
+            <li><a href="https://github.com/zligui" target="_blank" rel="noopener">💻 GitHub</a></li>
+            <li><span>📍 Marrakech, Maroc</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright" data-i18n="footer.copyright">© 2025 Oussama Zligui. Tous droits réservés.</p>
+        <p class="footer-made" data-i18n="footer.madeWith">Développé avec HTML, CSS & JavaScript vanilla</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/js/language.js"></script>
+  <script src="./assets/js/main.js"></script>
+  <script src="./assets/js/intersection.js"></script>
+  <script src="./assets/js/pages/about.js"></script>
+</body>
+</html>

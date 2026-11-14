@@ -1,0 +1,36 @@
+{
+  "name": "Oussama Zligui Portfolio",
+  "short_name": "Oussama Zligui",
+  "description": "Portfolio professionnel d'Oussama Zligui — Technicien Spécialisé en Infrastructure Digitale, spécialisé en réseaux, systèmes et cybersécurité.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0f1a",
+  "theme_color": "#00d4ff",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/assets/images/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["portfolio", "technology", "education"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Projets",
+      "short_name": "Projets",
+      "description": "Voir mes projets",
+      "url": "/projects/",
+      "icons": [{ "src": "/assets/images/favicon.svg", "sizes": "192x192" }]
+    },
+    {
+      "name": "Contact",
+      "short_name": "Contact",
+      "description": "Me contacter",
+      "url": "/contact.html",
+      "icons": [{ "src": "/assets/images/favicon.svg", "sizes": "192x192" }]
+    }
+  ]
+}

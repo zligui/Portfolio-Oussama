@@ -1,0 +1,129 @@
+/* ========================================
+   THEMES — Dark/Light & Reduced Motion
+   ======================================== */
+
+/* ---- Light Theme (Future) ---- */
+[data-theme="light"] {
+  --color-bg: #f8fafc;
+  --color-bg-secondary: #f1f5f9;
+  --color-surface: #ffffff;
+  --color-surface-elevated: #f8fafc;
+  --color-surface-hover: #f1f5f9;
+
+  --color-primary: #0091c7;
+  --color-primary-dim: #0077a3;
+  --color-primary-soft: rgba(0, 145, 199, 0.12);
+
+  --color-success: #00a85e;
+  --color-success-soft: rgba(0, 168, 94, 0.12);
+
+  --color-warning: #d98700;
+  --color-warning-soft: rgba(217, 135, 0, 0.12);
+
+  --color-error: #dc2626;
+  --color-error-soft: rgba(220, 38, 38, 0.12);
+
+  --color-text: #0f172a;
+  --color-text-muted: #475569;
+  --color-text-dim: #94a3b8;
+
+  --color-border: #e2e8f0;
+  --color-border-light: #cbd5e1;
+  --color-border-focus: var(--color-primary);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 12px 28px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 20px 40px rgba(0, 0, 0, 0.12);
+  --shadow-glow: 0 0 32px rgba(0, 145, 199, 0.18);
+  --shadow-glow-success: 0 0 32px rgba(0, 168, 94, 0.18);
+}
+
+/* ---- High Contrast (System) ---- */
+@media (prefers-contrast: high) {
+  :root {
+    --color-border: var(--color-text);
+    --color-border-light: var(--color-text);
+  }
+
+  [data-theme="light"] {
+    --color-border: var(--color-text);
+    --color-border-light: var(--color-text);
+  }
+}
+
+/* ---- Reduced Motion ---- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .hero-bg-pattern {
+    animation: none;
+  }
+
+  .terminal-cursor {
+    animation: none;
+    opacity: 1;
+  }
+
+  .timeline-marker.current {
+    animation: none;
+  }
+
+  .badge-concept {
+    animation: none;
+  }
+}
+
+/* ---- Print Styles ---- */
+@media print {
+  .header,
+  .footer,
+  .nav-toggle,
+  .hero-stats,
+  .btn,
+  .modal-overlay,
+  .tooltip::before,
+  .tooltip::after {
+    display: none !important;
+  }
+
+  .main {
+    padding-top: 0;
+  }
+
+  .hero {
+    min-height: auto;
+    padding-top: 0;
+  }
+
+  .page-header {
+    padding-top: 0;
+  }
+
+  body {
+    background: white !important;
+    color: black !important;
+  }
+
+  a {
+    color: black !important;
+    text-decoration: underline;
+  }
+
+  .card,
+  .skill-category,
+  .project-card,
+  .cert-card,
+  .content-block {
+    break-inside: avoid;
+    box-shadow: none !important;
+    border: 1px solid #ccc !important;
+  }
+}

@@ -1,0 +1,74 @@
+# GitHub Pages Deployment Workflow
+# Automatically deploys to GitHub Pages on push to main branch
+
+name: Deploy to GitHub Pages
+
+on:
+  # Trigger on push to main branch
+  push:
+    branches: [main]
+
+  # Allow manual triggering
+  workflow_dispatch:
+
+# Permissions for GitHub Pages deployment
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Allow only one concurrent deployment
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  # Build job
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v4
+        with:
+          # Enable static site generation
+          static_site_generator: custom
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          # Upload entire repository as static site
+          path: '.'
+          # Exclude unnecessary files
+          # Note: GitHub Pages will serve from root
+
+  # Deploy job
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+# Optional: Add a comment on the commit with deployment URL
+  # notify:
+  #   runs-on: ubuntu-latest
+  #   needs: deploy
+  #   if: github.event_name == 'push'
+  #   steps:
+  #     - name: Comment deployment URL
+  #       uses: actions/github-script@v7
+  #       with:
+  #         script: |
+  #           github.rest.issues.createComment({
+  #             issue_number: context.issue.number,
+  #             owner: context.repo.owner,
+  #             repo: context.repo.repo,
+  #             body: '🚀 Deployed to GitHub Pages: ${{ needs.deploy.outputs.page_url }}'
+  #           })

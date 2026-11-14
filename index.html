@@ -1,168 +1,331 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zligui Oussama | Network & Cybersecurity</title>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Fira+Code:wght@400&display=swap">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio professionnel d'Oussama Zligui — Technicien Spécialisé en Infrastructure Digitale, spécialisé en réseaux, systèmes et cybersécurité. Basé à Marrakech, Maroc.">
+  <meta name="keywords" content="IT Infrastructure, Réseaux, Cybersécurité, Systems Administration, Linux, Windows Server, pfSense, Wazuh, VPN, Monitoring">
+  <meta name="author" content="Oussama Zligui">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Oussama Zligui | IT Infrastructure, Networks & Cybersecurity">
+  <meta property="og:description" content="Technicien Spécialisé en Infrastructure Digitale — Réseaux, Systèmes, Cybersécurité. Portfolio professionnel avec projets, certifications et expérience.">
+  <meta property="og:image" content="./assets/images/og-image.svg">
+  <meta property="og:url" content="https://zligui.github.io/Portfolio-Oussama/">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Oussama Zligui Portfolio">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Oussama Zligui | IT Infrastructure, Networks & Cybersecurity">
+  <meta name="twitter:description" content="Technicien Spécialisé en Infrastructure Digitale — Réseaux, Systèmes, Cybersécurité.">
+  <meta name="twitter:image" content="./assets/images/og-image.svg">
+
+  <!-- JSON-LD Person Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Oussama Zligui",
+    "url": "https://zligui.github.io/Portfolio-Oussama/",
+    "image": "https://zligui.github.io/Portfolio-Oussama/assets/images/og-image.svg",
+    "email": "mailto:zliguioussama@gmail.com",
+    "telephone": "+212-6-40-75-71-03",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Marrakech",
+      "addressCountry": "MA"
+    },
+    "sameAs": [
+      "https://linkedin.com/in/ousama-zligui",
+      "https://github.com/zligui"
+    ],
+    "jobTitle": "Technicien Spécialisé en Infrastructure Digitale",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Freelance / Étudiant EMSI"
+    },
+    "knowsAbout": [
+      "Network Administration",
+      "Systems Administration",
+      "Cybersecurity",
+      "Linux",
+      "Windows Server",
+      "pfSense",
+      "Wazuh SIEM",
+      "VPN",
+      "Monitoring"
+    ],
+    "alumniOf": [
+      {
+        "@type": "EducationalOrganization",
+        "name": "OFPPT — ISTA NTIC Marrakech"
+      },
+      {
+        "@type": "EducationalOrganization",
+        "name": "EMSI — École Marocaine des Sciences de l'Ingénieur"
+      }
+    ]
+  }
+  </script>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg">
+  <link rel="icon" type="image/x-icon" href="./assets/images/favicon.ico">
+  <link rel="apple-touch-icon" href="./assets/images/apple-touch-icon.png">
+  <link rel="manifest" href="./manifest.json">
+
+  <!-- Preconnect for fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Fonts: Space Grotesk (headings) + JetBrains Mono (mono) -->
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" media="print" onload="this.media='all'">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="./assets/css/variables.css">
+  <link rel="stylesheet" href="./assets/css/base.css">
+  <link rel="stylesheet" href="./assets/css/components.css">
+  <link rel="stylesheet" href="./assets/css/layout.css">
+  <link rel="stylesheet" href="./assets/css/themes.css">
+  <link rel="stylesheet" href="./assets/css/pages/home.css">
+
+  <title>Oussama Zligui | IT Infrastructure, Networks & Cybersecurity</title>
 </head>
 <body>
-    <!-- Navigation -->
-    <nav>
-        <div class="container">
-            <a href="#" class="logo">Zligui<span>Oussama</span></a>
-            <div class="menu-toggle">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </div>
-    </nav>
+  <!-- Skip Link -->
+  <a href="#main" class="skip-link" data-i18n="common.skipLink">Aller au contenu principal</a>
 
+  <!-- Header -->
+  <header class="header" role="banner">
+    <div class="header-inner">
+      <a href="./index.html" class="logo" aria-label="Oussama Zligui - Accueil">
+        <span class="logo-mark" aria-hidden="true">OZ</span>
+        <span class="logo-text" data-i18n="site.name">Oussama Zligui</span>
+      </a>
+
+      <nav class="nav" role="navigation" aria-label="Navigation principale">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Ouvrir le menu">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+
+        <ul class="nav-list" id="nav-menu" role="menubar">
+          <li role="none"><a href="./index.html" class="nav-link" data-i18n="nav.home" role="menuitem">Accueil</a></li>
+          <li role="none"><a href="./about.html" class="nav-link" data-i18n="nav.about" role="menuitem">À propos</a></li>
+          <li role="none"><a href="./education.html" class="nav-link" data-i18n="nav.education" role="menuitem">Formation</a></li>
+          <li role="none"><a href="./experience.html" class="nav-link" data-i18n="nav.experience" role="menuitem">Expérience</a></li>
+          <li role="none"><a href="./skills.html" class="nav-link" data-i18n="nav.skills" role="menuitem">Compétences</a></li>
+          <li role="none"><a href="./certifications.html" class="nav-link" data-i18n="nav.certifications" role="menuitem">Certifications</a></li>
+          <li role="none"><a href="./projects/" class="nav-link" data-i18n="nav.projects" role="menuitem">Projets</a></li>
+          <li role="none"><a href="./contact.html" class="nav-link" data-i18n="nav.contact" role="menuitem">Contact</a></li>
+
+          <!-- Language Toggle -->
+          <li role="none">
+            <div class="lang-toggle" role="group" aria-label="Sélection de la langue">
+              <button id="lang-fr" class="lang-btn" data-lang="fr" role="menuitemradio" aria-pressed="true" data-i18n="lang.fr">FR</button>
+              <button id="lang-en" class="lang-btn" data-lang="en" role="menuitemradio" aria-pressed="false" data-i18n="lang.en">EN</button>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main" role="main">
     <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <h1 class="slide-in-left">Zligui Oussama</h1>
-                <h2 class="slide-in-right">IT | Network | Cybersecurity</h2>
-                <p class="fade-in">Junior Network Technician & IT Student passionate about Linux systems and network security</p>
-                <a href="cv.pdf" download class="btn fade-in">Download CV <i class="fas fa-download"></i></a>
-            </div>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg-pattern" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <span class="hero-badge" data-i18n="hero.badge">Technicien Spécialisé — Infrastructure Digitale</span>
+
+        <h1 id="hero-title" class="hero-title slide-up" data-i18n="hero.name">Oussama Zligui</h1>
+
+        <div class="hero-subtitle slide-up delay-1" id="hero-role" data-i18n="hero.role">IT Infrastructure | Réseaux | Cybersécurité</div>
+
+        <p class="hero-description slide-up delay-2" data-i18n="hero.description">
+          Technicien Spécialisé en Infrastructure Digitale (Option Systèmes et Réseaux) passionné par l'administration systèmes, la sécurité réseau et l'automatisation. Actuellement en 3ème année de Cycle Ingénierie à l'EMSI.
+        </p>
+
+        <div class="hero-actions slide-up delay-3">
+          <a href="./projects/" class="btn btn-primary btn-lg" data-i18n="hero.ctaPrimary">Voir mes projets</a>
+          <a href="./contact.html" class="btn btn-secondary btn-lg" data-i18n="hero.ctaSecondary">Me contacter</a>
         </div>
+
+        <div class="hero-stats slide-up delay-4" role="list" aria-label="Statistiques rapides">
+          <div class="stat-item" role="listitem">
+            <span class="stat-value" data-counter="3" data-counter-suffix="+">3</span>
+            <span class="stat-label" data-i18n="hero.stats.0.label">Stages</span>
+          </div>
+          <div class="stat-item" role="listitem">
+            <span class="stat-value" data-counter="3" data-counter-suffix="+">3</span>
+            <span class="stat-label" data-i18n="hero.stats.1.label">Projets</span>
+          </div>
+          <div class="stat-item" role="listitem">
+            <span class="stat-value" data-counter="4" data-counter-suffix="+">4</span>
+            <span class="stat-label" data-i18n="hero.stats.2.label">Certifications</span>
+          </div>
+          <div class="stat-item" role="listitem">
+            <span class="stat-value" data-counter="3" data-counter-suffix="+">3</span>
+            <span class="stat-label" data-i18n="hero.stats.3.label">Langues</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Terminal Animation -->
+      <div class="terminal reveal" style="margin-top: var(--space-3xl); max-width: 700px; margin-left: auto; margin-right: auto;" aria-hidden="true">
+        <div class="terminal-header">
+          <div class="terminal-dots">
+            <span></span><span></span><span></span>
+          </div>
+          <span class="terminal-title">portfolio:~$ whoami</span>
+        </div>
+        <div class="terminal-body">
+          <div class="terminal-line">
+            <span class="terminal-prompt">$</span>
+            <span class="terminal-output">Initializing portfolio...</span>
+          </div>
+          <div class="terminal-line">
+            <span class="terminal-prompt">$</span>
+            <span class="terminal-output primary">Loading skills: [Networks, Systems, Virtualization, Security, Tools]</span>
+          </div>
+          <div class="terminal-line">
+            <span class="terminal-prompt">$</span>
+            <span class="terminal-output success">Loading certifications: [Cisco Cybersecurity, Networking, Linux, Hardware]</span>
+          </div>
+          <div class="terminal-line">
+            <span class="terminal-prompt">$</span>
+            <span class="terminal-output warning">Loading projects: [Autonomous SOC, WireGuard VPN, InfraGuard]</span>
+          </div>
+          <div class="terminal-line">
+            <span class="terminal-prompt">$</span>
+            <span class="terminal-output">Status: <span class="terminal-output success">READY</span></span>
+          </div>
+          <div class="terminal-line">
+            <span class="terminal-prompt">$</span>
+            <span class="terminal-output"><span class="terminal-cursor"></span></span>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-content">
-                <div class="profile-img fade-in">
-                    <img src="images/profile.jpg" alt="Zligui Oussama">
-                </div>
-                <div class="bio slide-in-right">
-                    <h3>Network Enthusiast & Cybersecurity Learner</h3>
-                    <p>Moroccan IT student specializing in network infrastructure and cybersecurity solutions. Experienced with Linux systems administration and network troubleshooting.</p>
-                    
-                    <div class="skills">
-                        <h4>Technical Skills</h4>
-                        <div class="skill-item">
-                            <span>Network Configuration</span>
-                            <div class="skill-bar"><div class="skill-level" style="width: 85%"></div></div>
-                        </div>
-                        <div class="skill-item">
-                            <span>Linux Administration</span>
-                            <div class="skill-bar"><div class="skill-level" style="width: 80%"></div></div>
-                        </div>
-                        <div class="skill-item">
-                            <span>Cybersecurity</span>
-                            <div class="skill-bar"><div class="skill-level" style="width: 70%"></div></div>
-                        </div>
-                        <div class="skill-item">
-                            <span>Python Scripting</span>
-                            <div class="skill-bar"><div class="skill-level" style="width: 65%"></div></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <!-- Featured Projects -->
+    <section class="section" aria-labelledby="featured-projects-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="featured-projects-title" class="section-title" data-i18n="projects.title">Projets</h2>
+          <p class="section-subtitle" data-i18n="projects.subtitle">Projets d'infrastructure, sécurité et monitoring</p>
+        </header>
+
+        <div class="grid grid-3" id="featured-projects" role="list">
+          <!-- Projects injected by JS -->
         </div>
+
+        <div class="text-center reveal" style="margin-top: var(--space-2xl);">
+          <a href="./projects/" class="btn btn-secondary" data-i18n="common.viewProject">Voir tous les projets</a>
+        </div>
+      </div>
     </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <h2 class="section-title">Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-img">
-                        <img src="images/project1.jpg" alt="Network Project">
-                    </div>
-                    <div class="project-info">
-                        <h3>Enterprise Network Design</h3>
-                        <p>Designed and implemented a secure enterprise network infrastructure with VLANs, firewalls, and VPN access.</p>
-                        <div class="tech-used">
-                            <span>Cisco</span>
-                            <span>Firewall</span>
-                            <span>VLAN</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="project-card">
-                    <div class="project-img">
-                        <img src="images/project2.jpg" alt="Security Project">
-                    </div>
-                    <div class="project-info">
-                        <h3>Security Audit Tool</h3>
-                        <p>Developed a Python-based tool for automated network vulnerability scanning and reporting.</p>
-                        <div class="tech-used">
-                            <span>Python</span>
-                            <span>Nmap</span>
-                            <span>Bash</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="project-card">
-                    <div class="project-img">
-                        <img src="images/project3.jpg" alt="Linux Project">
-                    </div>
-                    <div class="project-info">
-                        <h3>Linux Server Setup</h3>
-                        <p>Configured and secured a Linux web server with automated backups and monitoring.</p>
-                        <div class="tech-used">
-                            <span>Ubuntu</span>
-                            <span>Apache</span>
-                            <span>Bash</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <!-- Featured Skills -->
+    <section class="section section-alt" aria-labelledby="featured-skills-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="featured-skills-title" class="section-title" data-i18n="skills.title">Compétences techniques</h2>
+          <p class="section-subtitle" data-i18n="skills.subtitle">Technologies et outils maîtrisés</p>
+        </header>
+
+        <div class="skills-grid" id="featured-skills" role="list">
+          <!-- Skills injected by JS -->
         </div>
+
+        <div class="text-center reveal" style="margin-top: var(--space-2xl);">
+          <a href="./skills.html" class="btn btn-secondary" data-i18n="common.readMore">Voir toutes les compétences</a>
+        </div>
+      </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            <div class="contact-content">
-                <div class="contact-info slide-in-left">
-                    <h3>Let's Connect</h3>
-                    <p>Interested in networking opportunities or have questions about my work?</p>
-                    
-                    <div class="social-links">
-                        <a href="mailto:zliguioussama@gmail.com" class="social-link">
-                            <i class="fas fa-envelope"></i>
-                            <span>zliguioussama@gmail.com</span>
-                        </a>
-                        <a href="https://github.com/zligui" target="_blank" class="social-link">
-                            <i class="fab fa-github"></i>
-                            <span>github.com/zligui</span>
-                        </a>
-                        <a href="https://www.linkedin.com/in/ousama-zligui-5a2605286" target="_blank" class="social-link">
-                            <i class="fab fa-linkedin"></i>
-                            <span>linkedin.com/in/ousama-zligui</span>
-                        </a>
-                    </div>
-                </div>
-            </div>
+    <!-- CTA Section -->
+    <section class="section section-bordered" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="content-block text-center reveal">
+          <h2 id="cta-title" class="section-title" style="margin-bottom: var(--space-md);" data-i18n="contact.title">Me contacter</h2>
+          <p class="section-subtitle" data-i18n="contact.subtitle">Disponible pour des opportunités en infrastructure, réseaux et cybersécurité</p>
+          <div class="hero-actions" style="justify-content: center; margin-top: var(--space-xl);">
+            <a href="./contact.html" class="btn btn-primary btn-lg" data-i18n="contact.cta">Me contacter</a>
+            <a href="./about.html" class="btn btn-secondary btn-lg" data-i18n="common.readMore">En savoir plus</a>
+          </div>
         </div>
+      </div>
     </section>
+  </main>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <p>&copy; <span id="year"></span> Zligui Oussama. All rights reserved.</p>
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="./index.html" class="footer-logo logo" aria-label="Oussama Zligui - Accueil">
+            <span class="logo-mark" aria-hidden="true">OZ</span>
+            <span class="logo-text" data-i18n="site.name">Oussama Zligui</span>
+          </a>
+          <p class="footer-description" data-i18n="site.description">
+            Technicien Spécialisé en Infrastructure Digitale — Réseaux, Systèmes, Cybersécurité.
+          </p>
         </div>
-    </footer>
 
-    <script src="main.js"></script>
+        <nav class="footer-nav" aria-label="Navigation">
+          <h3 class="footer-title" data-i18n="nav.home">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="./index.html" data-i18n="nav.home">Accueil</a></li>
+            <li><a href="./about.html" data-i18n="nav.about">À propos</a></li>
+            <li><a href="./education.html" data-i18n="nav.education">Formation</a></li>
+            <li><a href="./experience.html" data-i18n="nav.experience">Expérience</a></li>
+            <li><a href="./skills.html" data-i18n="nav.skills">Compétences</a></li>
+            <li><a href="./certifications.html" data-i18n="nav.certifications">Certifications</a></li>
+            <li><a href="./projects/" data-i18n="nav.projects">Projets</a></li>
+            <li><a href="./contact.html" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-nav" aria-label="Ressources">
+          <h3 class="footer-title">Ressources</h3>
+          <ul class="footer-links">
+            <li><a href="./assets/data/content.fr.json">Contenu FR (JSON)</a></li>
+            <li><a href="./assets/data/content.en.json">Contenu EN (JSON)</a></li>
+            <li><a href="https://github.com/zligui" target="_blank" rel="noopener">GitHub Repository</a></li>
+            <li><a href="./sitemap.xml">Plan du site</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-contact">
+          <h3 class="footer-title" data-i18n="contact.methods.0.label">Contact</h3>
+          <ul class="footer-links">
+            <li><a href="mailto:zliguioussama@gmail.com">📧 zliguioussama@gmail.com</a></li>
+            <li><a href="https://linkedin.com/in/ousama-zligui" target="_blank" rel="noopener">💼 LinkedIn</a></li>
+            <li><a href="https://github.com/zligui" target="_blank" rel="noopener">💻 GitHub</a></li>
+            <li><span>📍 Marrakech, Maroc</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright" data-i18n="footer.copyright">© 2025 Oussama Zligui. Tous droits réservés.</p>
+        <p class="footer-made" data-i18n="footer.madeWith">Développé avec HTML, CSS & JavaScript vanilla</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="./assets/js/language.js"></script>
+  <script src="./assets/js/main.js"></script>
+  <script src="./assets/js/intersection.js"></script>
+  <script src="./assets/js/pages/home.js"></script>
 </body>
 </html>
