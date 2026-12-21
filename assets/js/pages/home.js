@@ -119,12 +119,7 @@ const HomePage = (function() {
     const lines = content.hero.terminal.map((line, lineIndex) => `
       <div class="terminal-line" data-line-index="${lineIndex}">
         <span class="terminal-prompt">$</span>
-        <span class="terminal-output tone-${line.tone || 'default'}">
-          <span class="terminal-text">${escapeHtml(line.output)}</span>
-          ${lineIndex === content.hero.terminal.length - 1 && !prefersReducedMotion
-            ? '<span class="terminal-cursor" aria-hidden="true"></span>'
-            : ''}
-        </span>
+        <span class="terminal-output tone-${line.tone || 'default'}"><span class="terminal-text">${escapeHtml(line.output)}</span>${lineIndex === content.hero.terminal.length - 1 && !prefersReducedMotion ? '<span class="terminal-cursor" aria-hidden="true"></span>' : ''}</span>
       </div>
     `).join('');
 

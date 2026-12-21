@@ -82,8 +82,7 @@
     "description": "Specialized Technician in Digital Infrastructure (Systems and Networks option) passionate about systems administration, network security and automation. Currently in 3rd year of Engineering Cycle at EMSI.",
     "ctaPrimary": "View Projects",
     "ctaSecondary": "Contact Me",
-    "photoAlt": "Professional portrait of Oussama Zligui",
-    "photoTag": "Marrakech, Morocco",
+    "locationTag": "Marrakech, Morocco",
     "terminalTitle": "portfolio:~$",
     "terminal": [
       {
@@ -118,7 +117,6 @@
   "about": {
     "title": "About Me",
     "subtitle": "Technical profile and professional qualities",
-    "photoAlt": "Oussama Zligui — Specialized Technician in Digital Infrastructure",
     "profileTitle": "Technical profile",
     "profile": "Specialized Technician in Digital Infrastructure (Systems and Networks option) graduated from ISTA NTIC Marrakech (OFPPT). Currently in 3rd year of Computer Engineering and Networks Cycle at EMSI with a planned orientation towards Cybersecurity.\n\nMy background combines solid academic training with practical experience gained during company internships and academic laboratory work. I am passionate about network architecture, defensive security, infrastructure automation and proactive monitoring.",
     "qualities": {

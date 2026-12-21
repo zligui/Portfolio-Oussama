@@ -75,7 +75,6 @@ Portfolio-Oussama/
 │   │   ├── intersection.js    # Animations au scroll + compteurs (window.IntersectionAnimations)
 │   │   └── pages/             # Logique par page (home, projects-index, project-detail, etc.)
 │   ├── images/
-│   │   ├── profile.jpg        # Portrait professionnel
 │   │   ├── og-image.png       # Open Graph / Twitter image (1200×630)
 │   │   ├── favicon.svg / favicon.ico
 │   │   ├── apple-touch-icon.png

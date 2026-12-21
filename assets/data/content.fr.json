@@ -82,8 +82,7 @@
     "description": "Technicien Spécialisé en Infrastructure Digitale (Option Systèmes et Réseaux) passionné par l'administration systèmes, la sécurité réseau et l'automatisation. Actuellement en 3ème année de Cycle Ingénierie à l'EMSI.",
     "ctaPrimary": "Voir mes projets",
     "ctaSecondary": "Me contacter",
-    "photoAlt": "Portrait professionnel d'Oussama Zligui",
-    "photoTag": "Marrakech, Maroc",
+    "locationTag": "Marrakech, Maroc",
     "terminalTitle": "portfolio:~$",
     "terminal": [
       {
@@ -118,7 +117,6 @@
   "about": {
     "title": "À propos de moi",
     "subtitle": "Profil technique et qualités professionnelles",
-    "photoAlt": "Oussama Zligui — Technicien Spécialisé en Infrastructure Digitale",
     "profileTitle": "Profil technique",
     "profile": "Technicien Spécialisé en Infrastructure Digitale (Option Systèmes et Réseaux) diplômé de l'ISTA NTIC Marrakech (OFPPT). Actuellement en 3ème année du Cycle Ingénierie Informatique et Réseaux à l'EMSI avec une orientation prévue vers la Cybersécurité.\n\nMon parcours combine une solide formation académique avec une expérience pratique acquise lors de stages en entreprise et en laboratoire académique. Je suis passionné par l'architecture réseau, la sécurité défensive, l'automatisation d'infrastructure et le monitoring proactif.",
     "qualities": {

@@ -2,25 +2,51 @@
    ABOUT PAGE STYLES
    ======================================== */
 
-/* ---- Profile Illustration ---- */
-.profile-illustration {
-  width: 200px;
-  height: 200px;
-  border-radius: var(--radius-xl);
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
+/* ---- Profile Monogram ---- */
+.profile-monogram {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: var(--space-md);
-  box-shadow: var(--shadow-lg);
+  width: 200px;
+  height: 200px;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  border: 1px solid var(--color-border-light);
+  background:
+    radial-gradient(ellipse 70% 75% at 50% 50%, rgba(74, 158, 255, 0.18), transparent 70%),
+    linear-gradient(150deg, var(--color-surface) 0%, var(--color-bg-secondary) 100%);
+  box-shadow: var(--shadow-lg), 0 0 34px rgba(74, 158, 255, 0.12);
+}
+
+.profile-monogram::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(74, 158, 255, 0.09) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(74, 158, 255, 0.09) 1px, transparent 1px);
+  background-size: 26px 26px;
+  -webkit-mask-image: radial-gradient(ellipse 82% 82% at 50% 50%, #000 30%, transparent 100%);
+  mask-image: radial-gradient(ellipse 82% 82% at 50% 50%, #000 30%, transparent 100%);
+  pointer-events: none;
+}
+
+.profile-monogram-mark {
+  --monogram-size: 104px;
+  position: relative;
+  z-index: 1;
 }
 
 @media (max-width: 768px) {
-  .profile-illustration {
-    width: 160px;
-    height: 160px;
+  .profile-monogram {
+    width: 168px;
+    height: 168px;
     margin: 0 auto;
+  }
+
+  .profile-monogram-mark {
+    --monogram-size: 88px;
   }
 
   .media {
