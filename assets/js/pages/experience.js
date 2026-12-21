@@ -23,6 +23,16 @@ const ExperiencePage = (function() {
   }
 
   /**
+   * Escape HTML to prevent XSS
+   */
+  function escapeHtml(text) {
+    if (!text) return '';
+    const div = document.createElement('div');
+    div.textContent = text;
+    return div.innerHTML;
+  }
+
+  /**
    * Render company internships
    */
   function renderInternships() {
@@ -61,7 +71,7 @@ const ExperiencePage = (function() {
 
     container.innerHTML = items.map((item, index) => `
       <article class="timeline-item reveal" style="animation-delay: ${index * 150}ms" role="listitem">
-        <div class="timeline-marker" style="border-color: var(--color-success);" aria-hidden="true"></div>
+        <div class="timeline-marker marker-accent" aria-hidden="true"></div>
         <time class="timeline-date" datetime="${getDateTime(item.period)}" data-i18n="experience.academicLab.items.${index}.period">${escapeHtml(item.period)}</time>
         <h3 class="timeline-title" data-i18n="experience.academicLab.items.${index}.title">${escapeHtml(item.title)}</h3>
         <p class="timeline-institution">
@@ -83,49 +93,17 @@ const ExperiencePage = (function() {
    */
   function renderKeyTechnologies() {
     const container = document.getElementById('experience-tech');
-    if (!container) return;
+    if (!container || !content?.experience?.techCategories) return;
 
-    // Aggregate technologies from all experience items
-    const techCategories = [
-      {
-        icon: '🔥',
-        title: 'PFE / Sécurité',
-        tags: ['pfSense', 'Wazuh SIEM', 'VMware', 'VPN IPsec', 'Analyse de logs', 'Contrôle d\'accès']
-      },
-      {
-        icon: '🪟',
-        title: 'Administration Windows',
-        tags: ['Active Directory', 'GPO', 'DNS', 'DHCP', 'Windows Server 2016/2019']
-      },
-      {
-        icon: '🔌',
-        title: 'Réseau & Infrastructure',
-        tags: ['Câblage RJ45', 'Brassage', 'Hikvision', 'VLAN', 'Switching', 'Maintenance']
-      },
-      {
-        icon: '☁️',
-        title: 'Virtualisation & Lab',
-        tags: ['VMware', 'VirtualBox', 'Proxmox VE', 'Hyper-V', 'Linux', 'Windows Server']
-      },
-      {
-        icon: '🛡️',
-        title: 'Monitoring & Sécurité',
-        tags: ['Wazuh', 'Suricata', 'Analyse logs', 'Supervision', 'SIEM', 'Alerting']
-      },
-      {
-        icon: '🛠️',
-        title: 'Outils & Diagnostics',
-        tags: ['Wireshark', 'Nmap', 'Packet Tracer', 'EVE-NG', 'GNS3']
-      }
-    ];
+    const techCategories = content.experience.techCategories;
 
     container.innerHTML = techCategories.map((cat, index) => `
       <article class="experience-tech-card reveal" style="animation-delay: ${index * 100}ms" role="listitem">
-        <div class="experience-tech-icon" aria-hidden="true">${cat.icon}</div>
-        <h3 class="experience-tech-title">${escapeHtml(cat.title)}</h3>
-        <div class="experience-tech-tags" role="list" aria-label="${escapeHtml(cat.title)} technologies">
-          ${cat.tags.map(tag => `
-            <span class="tech-tag" role="listitem">${escapeHtml(tag)}</span>
+        <div class="experience-tech-icon">${Icons.render(cat.icon)}</div>
+        <h3 class="experience-tech-title" data-i18n="experience.techCategories.${index}.title">${escapeHtml(cat.title)}</h3>
+        <div class="experience-tech-tags" role="list" data-i18n-aria-label="experience.techCategories.${index}.title">
+          ${cat.tags.map((tag, tIndex) => `
+            <span class="tech-tag" role="listitem" data-i18n="experience.techCategories.${index}.tags.${tIndex}">${escapeHtml(tag)}</span>
           `).join('')}
         </div>
       </article>
@@ -138,16 +116,6 @@ const ExperiencePage = (function() {
   function getDateTime(period) {
     const match = period.match(/(\d{4})/);
     return match ? match[1] : new Date().getFullYear().toString();
-  }
-
-  /**
-   * Escape HTML to prevent XSS
-   */
-  function escapeHtml(text) {
-    if (!text) return '';
-    const div = document.createElement('div');
-    div.textContent = text;
-    return div.innerHTML;
   }
 
   // Listen for language changes

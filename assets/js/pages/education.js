@@ -22,6 +22,16 @@ const EducationPage = (function() {
   }
 
   /**
+   * Escape HTML to prevent XSS
+   */
+  function escapeHtml(text) {
+    if (!text) return '';
+    const div = document.createElement('div');
+    div.textContent = text;
+    return div.innerHTML;
+  }
+
+  /**
    * Render education timeline
    */
   function renderTimeline() {
@@ -32,7 +42,7 @@ const EducationPage = (function() {
 
     container.innerHTML = items.map((item, index) => `
       <article class="timeline-item reveal" style="animation-delay: ${index * 150}ms" role="listitem">
-        <div class="timeline-marker ${item.status === 'En cours' || item.status === 'In progress' ? 'current' : ''}" aria-hidden="true"></div>
+        <div class="timeline-marker ${getMarkerClass(item)}" aria-hidden="true"></div>
         <time class="timeline-date" datetime="${getDateTime(item.period)}" data-i18n="education.items.${index}.period">${escapeHtml(item.period)}</time>
         <h3 class="timeline-title" data-i18n="education.items.${index}.title">${escapeHtml(item.title)}</h3>
         ${item.subtitle ? `<p class="timeline-subtitle" data-i18n="education.items.${index}.subtitle">${escapeHtml(item.subtitle)}</p>` : ''}
@@ -41,7 +51,7 @@ const EducationPage = (function() {
           <span class="divider" aria-hidden="true"></span>
           <span data-i18n="education.items.${index}.location">${escapeHtml(item.location)}</span>
         </div>
-        <span class="timeline-status ${getStatusClass(item.status)}" data-i18n="education.items.${index}.status">${escapeHtml(item.status)}</span>
+        <span class="timeline-status ${getStatusClass(item.statusType)}" data-i18n="education.items.${index}.status">${escapeHtml(item.status)}</span>
         <ul class="timeline-details" role="list">
           ${item.details.map((detail, dIndex) => `
             <li role="listitem" data-i18n="education.items.${index}.details.${dIndex}">${escapeHtml(detail)}</li>
@@ -56,34 +66,17 @@ const EducationPage = (function() {
    */
   function renderKeyLearnings() {
     const container = document.getElementById('key-learnings');
-    if (!container || !content?.education?.items) return;
+    if (!container || !content?.education?.learnings) return;
 
-    // Extract unique learnings from all education items
-    const learnings = [
-      {
-        icon: '🌐',
-        title: content.education.items[0]?.details?.slice(0, 3).join(', ') || 'Réseaux & Infrastructure',
-        items: content.education.items[0]?.details || []
-      },
-      {
-        icon: '🖥️',
-        title: content.education.items[1]?.details?.slice(0, 3).join(', ') || 'Ingénierie & Systèmes',
-        items: content.education.items[1]?.details || []
-      },
-      {
-        icon: '📚',
-        title: content.education.items[2]?.details?.slice(0, 3).join(', ') || 'Fondamentaux Scientifiques',
-        items: content.education.items[2]?.details || []
-      }
-    ];
+    const learnings = content.education.learnings;
 
     container.innerHTML = learnings.map((learning, index) => `
       <article class="learning-card reveal" style="animation-delay: ${index * 100}ms" role="listitem">
-        <div class="learning-icon" aria-hidden="true">${learning.icon}</div>
-        <h3 class="learning-title">${escapeHtml(learning.title.split(',')[0])}</h3>
+        <div class="learning-icon">${Icons.render(learning.icon)}</div>
+        <h3 class="learning-title" data-i18n="education.learnings.${index}.title">${escapeHtml(learning.title)}</h3>
         <ul class="learning-items" role="list">
-          ${learning.items.slice(0, 4).map(item => `
-            <li role="listitem">${escapeHtml(item)}</li>
+          ${learning.items.map((item, iIndex) => `
+            <li role="listitem" data-i18n="education.learnings.${index}.items.${iIndex}">${escapeHtml(item)}</li>
           `).join('')}
         </ul>
       </article>
@@ -91,37 +84,34 @@ const EducationPage = (function() {
   }
 
   /**
+   * Get marker CSS class based on item status
+   */
+  function getMarkerClass(item) {
+    if (item.current) return 'current';
+    if (item.statusType === 'completed') return 'completed';
+    if (item.statusType === 'in-progress') return 'in-progress';
+    if (item.statusType === 'obtained') return 'obtained';
+    return 'completed';
+  }
+
+  /**
    * Get status CSS class
    */
-  function getStatusClass(status) {
-    const statusMap = {
-      'Terminé': 'completed',
-      'Completed': 'completed',
-      'En cours': 'in-progress',
-      'In progress': 'in-progress',
-      'Obtenu': 'obtained',
-      'Obtained': 'obtained'
+  function getStatusClass(statusType) {
+    const map = {
+      completed: 'completed',
+      'in-progress': 'in-progress',
+      obtained: 'obtained'
     };
-    return statusMap[status] || 'completed';
+    return map[statusType] || 'completed';
   }
 
   /**
    * Extract datetime from period string for time element
    */
   function getDateTime(period) {
-    // Try to extract year from period like "2025–2026" or "2024"
     const match = period.match(/(\d{4})/);
     return match ? match[1] : new Date().getFullYear().toString();
-  }
-
-  /**
-   * Escape HTML to prevent XSS
-   */
-  function escapeHtml(text) {
-    if (!text) return '';
-    const div = document.createElement('div');
-    div.textContent = text;
-    return div.innerHTML;
   }
 
   // Listen for language changes

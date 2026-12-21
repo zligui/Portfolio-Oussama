@@ -7,15 +7,83 @@
   <meta name="keywords" content="Projets, Autonomous SOC, WireGuard VPN, InfraGuard, Cybersécurité, Monitoring, pfSense, Wazuh, Azure, Prometheus, Grafana">
   <meta name="author" content="Oussama Zligui">
   <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#061329">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Projets | Oussama Zligui">
   <meta property="og:description" content="3 projets : Autonomous SOC (Apex Predator), WireGuard VPN Monitoring (PFE), InfraGuard (Concept).">
-  <meta property="og:image" content="../assets/images/og-image.svg">
-  <meta property="og:url" content="https://zligui.github.io/Portfolio-Oussama/projects/">
+  <meta property="og:image" content="https://zligui.github.io/Portfolio-Oussama/assets/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Projets d'infrastructure et cybersécurité d'Oussama Zligui">
+  <meta property="og:url" content="https://zligui.github.io/Portfolio-Oussama/projects/index.html">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:site_name" content="Oussama Zligui">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Projets | Oussama Zligui">
+  <meta name="twitter:description" content="3 projets : Autonomous SOC (Apex Predator), WireGuard VPN Monitoring (PFE), InfraGuard (Concept).">
+  <meta name="twitter:image" content="https://zligui.github.io/Portfolio-Oussama/assets/images/og-image.png">
+  <meta name="twitter:image:alt" content="Projets d'infrastructure et cybersécurité d'Oussama Zligui">
+
+  <link rel="canonical" href="https://zligui.github.io/Portfolio-Oussama/projects/index.html">
+  <link rel="alternate" hreflang="fr" href="https://zligui.github.io/Portfolio-Oussama/projects/index.html">
+  <link rel="alternate" hreflang="en" href="https://zligui.github.io/Portfolio-Oussama/projects/index.html">
+  <link rel="alternate" hreflang="x-default" href="https://zligui.github.io/Portfolio-Oussama/projects/index.html">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Oussama Zligui",
+  "url": "https://zligui.github.io/Portfolio-Oussama/projects/",
+  "image": "https://zligui.github.io/Portfolio-Oussama/assets/images/og-image.png",
+  "email": "mailto:zliguioussama@gmail.com",
+  "telephone": "+212-6-40-75-71-03",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Marrakech",
+    "addressCountry": "MA"
+  },
+  "sameAs": [
+    "https://linkedin.com/in/ousama-zligui",
+    "https://github.com/zligui"
+  ],
+  "jobTitle": "Technicien Spécialisé en Infrastructure Digitale",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Freelance / Étudiant EMSI"
+  },
+  "knowsAbout": [
+    "Network Administration",
+    "Systems Administration",
+    "Cybersecurity",
+    "Linux",
+    "Windows Server",
+    "pfSense",
+    "Wazuh SIEM",
+    "VPN",
+    "Monitoring"
+  ],
+  "alumniOf": [
+    {
+      "@type": "EducationalOrganization",
+      "name": "OFPPT — ISTA NTIC Marrakech"
+    },
+    {
+      "@type": "EducationalOrganization",
+      "name": "EMSI — École Marocaine des Sciences de l'Ingénieur"
+    }
+  ]
+}
+  </script>
 
   <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
   <link rel="icon" type="image/x-icon" href="../assets/images/favicon.ico">
+  <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
+  <link rel="manifest" href="../manifest.json">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
@@ -30,37 +98,38 @@
 
   <title>Projets | Oussama Zligui</title>
 </head>
-<body>
-  <a href="#main" class="skip-link" data-i18n="common.skipLink">Aller au contenu principal</a>
+<body data-page="projects">
+  <a href="../index.html" class="skip-link" data-i18n="common.skipLink">Aller au contenu principal</a>
 
   <header class="header" role="banner">
     <div class="header-inner">
-      <a href="../index.html" class="logo" aria-label="Oussama Zligui - Accueil">
+      <a href="../index.html" class="logo" aria-label="Projets | Oussama Zligui">
         <span class="logo-mark" aria-hidden="true">OZ</span>
         <span class="logo-text" data-i18n="site.name">Oussama Zligui</span>
       </a>
 
-      <nav class="nav" role="navigation" aria-label="Navigation principale">
-        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Ouvrir le menu">
+      <nav class="nav" data-i18n-aria-label="nav.ariaLabel">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu"
+                data-i18n-aria-label="nav.openMenu">
           <span aria-hidden="true"></span>
           <span aria-hidden="true"></span>
           <span aria-hidden="true"></span>
         </button>
 
-        <ul class="nav-list" id="nav-menu" role="menubar">
-          <li role="none"><a href="../index.html" class="nav-link" data-i18n="nav.home" role="menuitem">Accueil</a></li>
-          <li role="none"><a href="../about.html" class="nav-link" data-i18n="nav.about" role="menuitem">À propos</a></li>
-          <li role="none"><a href="../education.html" class="nav-link" data-i18n="nav.education" role="menuitem">Formation</a></li>
-          <li role="none"><a href="../experience.html" class="nav-link" data-i18n="nav.experience" role="menuitem">Expérience</a></li>
-          <li role="none"><a href="../skills.html" class="nav-link" data-i18n="nav.skills" role="menuitem">Compétences</a></li>
-          <li role="none"><a href="../certifications.html" class="nav-link" data-i18n="nav.certifications" role="menuitem">Certifications</a></li>
-          <li role="none"><a href="../projects/" class="nav-link active" data-i18n="nav.projects" role="menuitem" aria-current="page">Projets</a></li>
-          <li role="none"><a href="../contact.html" class="nav-link" data-i18n="nav.contact" role="menuitem">Contact</a></li>
+        <ul class="nav-list" id="nav-menu">
+          <li><a href="../index.html" class="nav-link" data-i18n="nav.home">Accueil</a></li>
+          <li><a href="../about.html" class="nav-link" data-i18n="nav.about">À propos</a></li>
+          <li><a href="../education.html" class="nav-link" data-i18n="nav.education">Formation</a></li>
+          <li><a href="../experience.html" class="nav-link" data-i18n="nav.experience">Expérience</a></li>
+          <li><a href="../skills.html" class="nav-link" data-i18n="nav.skills">Compétences</a></li>
+          <li><a href="../certifications.html" class="nav-link" data-i18n="nav.certifications">Certifications</a></li>
+          <li><a href="../projects/" class="nav-link active" data-i18n="nav.projects">Projets</a></li>
+          <li><a href="../contact.html" class="nav-link" data-i18n="nav.contact">Contact</a></li>
 
-          <li role="none">
-            <div class="lang-toggle" role="group" aria-label="Sélection de la langue">
-              <button id="lang-fr" class="lang-btn" data-lang="fr" role="menuitemradio" aria-pressed="true" data-i18n="lang.fr">FR</button>
-              <button id="lang-en" class="lang-btn" data-lang="en" role="menuitemradio" aria-pressed="false" data-i18n="lang.en">EN</button>
+          <li>
+            <div class="lang-toggle" data-i18n-aria-label="nav.langLabel">
+              <button id="lang-fr" class="lang-btn" data-lang="fr" aria-pressed="true" data-i18n="lang.fr">FR</button>
+              <button id="lang-en" class="lang-btn" data-lang="en" aria-pressed="false" data-i18n="lang.en">EN</button>
             </div>
           </li>
         </ul>
@@ -96,7 +165,7 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <a href="../index.html" class="footer-logo logo" aria-label="Oussama Zligui - Accueil">
+          <a href="../index.html" class="footer-logo logo" aria-label="Projets | Oussama Zligui">
             <span class="logo-mark" aria-hidden="true">OZ</span>
             <span class="logo-text" data-i18n="site.name">Oussama Zligui</span>
           </a>
@@ -105,8 +174,8 @@
           </p>
         </div>
 
-        <nav class="footer-nav" aria-label="Navigation">
-          <h3 class="footer-title" data-i18n="nav.home">Navigation</h3>
+        <nav class="footer-nav" data-i18n-aria-label="footer.navigation">
+          <h3 class="footer-title" data-i18n="footer.navigation">Navigation</h3>
           <ul class="footer-links">
             <li><a href="../index.html" data-i18n="nav.home">Accueil</a></li>
             <li><a href="../about.html" data-i18n="nav.about">À propos</a></li>
@@ -119,35 +188,37 @@
           </ul>
         </nav>
 
-        <nav class="footer-nav" aria-label="Ressources">
-          <h3 class="footer-title">Ressources</h3>
-          <ul class="footer-links">
-            <li><a href="../assets/data/content.fr.json">Contenu FR (JSON)</a></li>
-            <li><a href="../assets/data/content.en.json">Contenu EN (JSON)</a></li>
-            <li><a href="https://github.com/zligui" target="_blank" rel="noopener">GitHub Repository</a></li>
-            <li><a href="../sitemap.xml">Plan du site</a></li>
+        <nav class="footer-nav" data-i18n-aria-label="footer.contact">
+          <h3 class="footer-title" data-i18n="footer.contact">Contact</h3>
+          <ul class="footer-links footer-social">
+            <li><a href="mailto:zliguioussama@gmail.com" class="social-link" aria-label="Email - Oussama Zligui"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span>zliguioussama@gmail.com</span></a></li>
+            <li><a href="https://linkedin.com/in/ousama-zligui" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn - Oussama Zligui"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg><span>LinkedIn</span></a></li>
+            <li><a href="https://github.com/zligui" target="_blank" rel="noopener" class="social-link" aria-label="GitHub - Oussama Zligui"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true" focusable="false"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.41-5.25 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35 .5 12 .5z"/></svg><span>GitHub</span></a></li>
+            <li><span class="social-link" aria-label="Marrakech, Maroc"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Marrakech, Maroc</span></span></li>
           </ul>
         </nav>
 
-        <div class="footer-contact">
-          <h3 class="footer-title" data-i18n="contact.methods.0.label">Contact</h3>
+        <nav class="footer-nav" data-i18n-aria-label="footer.links">
+          <h3 class="footer-title" data-i18n="footer.links">Ressources</h3>
           <ul class="footer-links">
-            <li><a href="mailto:zliguioussama@gmail.com">📧 zliguioussama@gmail.com</a></li>
-            <li><a href="https://linkedin.com/in/ousama-zligui" target="_blank" rel="noopener">💼 LinkedIn</a></li>
-            <li><a href="https://github.com/zligui" target="_blank" rel="noopener">💻 GitHub</a></li>
-            <li><span>📍 Marrakech, Maroc</span></li>
+            <li><a href="../assets/data/content.fr.json">Contenu FR (JSON)</a></li>
+            <li><a href="../assets/data/content.en.json">Contenu EN (JSON)</a></li>
+            <li><a href="https://github.com/zligui/Portfolio-Oussama" target="_blank" rel="noopener">Dépôt GitHub</a></li>
+            <li><a href="../sitemap.xml">Plan du site</a></li>
           </ul>
-        </div>
+        </nav>
       </div>
 
       <div class="footer-bottom">
-        <p class="footer-copyright" data-i18n="footer.copyright">© 2025 Oussama Zligui. Tous droits réservés.</p>
+        <p class="footer-copyright" data-i18n="footer.copyright">© {year} Oussama Zligui. Tous droits réservés.</p>
         <p class="footer-made" data-i18n="footer.madeWith">Développé avec HTML, CSS & JavaScript vanilla</p>
+        <a href="#" class="footer-back-to-top" data-i18n="footer.backToTop">Retour en haut</a>
       </div>
     </div>
   </footer>
 
   <script src="../assets/js/language.js"></script>
+  <script src="../assets/js/icons.js"></script>
   <script src="../assets/js/main.js"></script>
   <script src="../assets/js/intersection.js"></script>
   <script src="../assets/js/pages/projects-index.js"></script>

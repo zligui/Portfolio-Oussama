@@ -21,6 +21,16 @@ const CertificationsPage = (function() {
   }
 
   /**
+   * Escape HTML to prevent XSS
+   */
+  function escapeHtml(text) {
+    if (!text) return '';
+    const div = document.createElement('div');
+    div.textContent = text;
+    return div.innerHTML;
+  }
+
+  /**
    * Render certifications
    */
   function renderCertifications() {
@@ -31,22 +41,12 @@ const CertificationsPage = (function() {
 
     container.innerHTML = items.map((cert, index) => `
       <article class="cert-card reveal" style="animation-delay: ${index * 100}ms" role="listitem">
-        <div class="cert-icon" aria-hidden="true">${cert.icon}</div>
+        <div class="cert-icon">${Icons.render(cert.icon)}</div>
         <h3 class="cert-title" data-i18n="certifications.items.${index}.name">${escapeHtml(cert.name)}</h3>
         <p class="cert-issuer" data-i18n="certifications.items.${index}.issuer">${escapeHtml(cert.issuer)}</p>
-        <p class="cert-year" data-i18n="certifications.items.${index}.year">Cisco Networking Academy</p>
+        <p class="cert-year" data-i18n="certifications.items.${index}.program">${escapeHtml(cert.program)}</p>
       </article>
     `).join('');
-  }
-
-  /**
-   * Escape HTML to prevent XSS
-   */
-  function escapeHtml(text) {
-    if (!text) return '';
-    const div = document.createElement('div');
-    div.textContent = text;
-    return div.innerHTML;
   }
 
   // Listen for language changes

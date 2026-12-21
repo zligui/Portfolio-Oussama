@@ -21,6 +21,16 @@ const SkillsPage = (function() {
   }
 
   /**
+   * Escape HTML to prevent XSS
+   */
+  function escapeHtml(text) {
+    if (!text) return '';
+    const div = document.createElement('div');
+    div.textContent = text;
+    return div.innerHTML;
+  }
+
+  /**
    * Render skills categories
    */
   function renderSkills() {
@@ -32,26 +42,16 @@ const SkillsPage = (function() {
     container.innerHTML = categories.map((category, index) => `
       <article class="skill-category reveal" style="animation-delay: ${index * 100}ms" role="listitem">
         <header class="skill-category-header">
-          <div class="skill-category-icon" aria-hidden="true">${category.icon}</div>
+          <div class="skill-category-icon">${Icons.render(category.icon)}</div>
           <h3 class="skill-category-title" data-i18n="skills.categories.${index}.name">${escapeHtml(category.name)}</h3>
         </header>
-        <div class="skill-tags" role="list" aria-label="${escapeHtml(category.name)} technologies">
+        <div class="skill-tags" role="list" data-i18n-aria-label="skills.categories.${index}.name">
           ${category.tags.map((tag, tIndex) => `
             <span class="skill-tag" role="listitem" data-i18n="skills.categories.${index}.tags.${tIndex}">${escapeHtml(tag)}</span>
           `).join('')}
         </div>
       </article>
     `).join('');
-  }
-
-  /**
-   * Escape HTML to prevent XSS
-   */
-  function escapeHtml(text) {
-    if (!text) return '';
-    const div = document.createElement('div');
-    div.textContent = text;
-    return div.innerHTML;
   }
 
   // Listen for language changes

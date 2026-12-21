@@ -1,36 +1,7 @@
 # robots.txt for Oussama Zligui Portfolio
-# Generated automatically
 
 User-agent: *
 Allow: /
 
 # Sitemap
 Sitemap: https://zligui.github.io/Portfolio-Oussama/sitemap.xml
-
-# Host
-Host: https://zligui.github.io
-
-# Crawl-delay (optional, be respectful)
-Crawl-delay: 10
-
-# Disallow private/admin areas (none in this static site)
-# Disallow: /assets/data/
-# Disallow: /assets/js/
-# Disallow: /assets/css/
-# Disallow: /projects/*.html
-
-# Allow all important pages
-Allow: /index.html
-Allow: /about.html
-Allow: /education.html
-Allow: /experience.html
-Allow: /skills.html
-Allow: /certifications.html
-Allow: /projects/
-Allow: /projects/index.html
-Allow: /projects/autonomous-soc.html
-Allow: /projects/wireguard-vpn.html
-Allow: /projects/infraguard.html
-Allow: /contact.html
-Allow: /assets/images/
-Allow: /manifest.json

@@ -10,7 +10,7 @@
 #skills-categories .skill-category.reveal {
   opacity: 0;
   transform: translateY(20px);
-  transition: opacity var(--transition-slow) ease, transform var(--transition-slow) ease;
+  transition: opacity var(--transition-slow), transform var(--transition-slow);
 }
 
 #skills-categories .skill-category.reveal.visible {

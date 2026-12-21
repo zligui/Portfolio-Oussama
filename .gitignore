@@ -1,0 +1,22 @@
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Editor / IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Build / local server ---
+_site/
+dist/
+build/
+*.log
+npm-debug.log*
+
+# --- Temporary / local test ---
+tmp/
+temp/

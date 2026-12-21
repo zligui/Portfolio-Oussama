@@ -69,7 +69,7 @@ a {
 }
 
 a:hover {
-  color: var(--color-primary-dim);
+  color: var(--color-accent);
 }
 
 a:focus-visible {
@@ -244,13 +244,15 @@ button {
 
 .btn-primary {
   background: var(--color-primary);
-  color: var(--color-bg);
+  color: #041126;
   border-color: var(--color-primary);
+  font-weight: var(--font-weight-semibold);
 }
 
 .btn-primary:hover:not(:disabled) {
   background: var(--color-primary-dim);
   border-color: var(--color-primary-dim);
+  color: #041126;
   transform: translateY(-2px);
   box-shadow: var(--shadow-glow);
 }
@@ -405,31 +407,31 @@ button {
 /* ---- Animation Classes ---- */
 .fade-in {
   opacity: 0;
-  animation: fadeIn var(--transition-slower) ease forwards;
+  animation: fadeIn var(--transition-slower) forwards;
 }
 
 .slide-up {
   opacity: 0;
   transform: translateY(30px);
-  animation: slideUp var(--transition-slower) ease forwards;
+  animation: slideUp var(--transition-slower) forwards;
 }
 
 .slide-down {
   opacity: 0;
   transform: translateY(-30px);
-  animation: slideDown var(--transition-slower) ease forwards;
+  animation: slideDown var(--transition-slower) forwards;
 }
 
 .slide-left {
   opacity: 0;
   transform: translateX(-30px);
-  animation: slideLeft var(--transition-slower) ease forwards;
+  animation: slideLeft var(--transition-slower) forwards;
 }
 
 .slide-right {
   opacity: 0;
   transform: translateX(30px);
-  animation: slideRight var(--transition-slower) ease forwards;
+  animation: slideRight var(--transition-slower) forwards;
 }
 
 @keyframes fadeIn {
@@ -460,16 +462,80 @@ button {
 .delay-5 { animation-delay: 500ms; }
 .delay-6 { animation-delay: 600ms; }
 
-/* Scroll reveal (JS-enhanced) */
-.reveal {
-  opacity: 0;
-  transform: translateY(20px);
-  transition: opacity var(--transition-slow) ease, transform var(--transition-slow) ease;
+/* Entrance animations must never leave content invisible */
+@media (prefers-reduced-motion: reduce) {
+  .fade-in,
+  .slide-up,
+  .slide-down,
+  .slide-left,
+  .slide-right {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
 }
 
-.reveal.visible {
+/* Scroll reveal (JS-enhanced: only hidden when JS is running) */
+.js .reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity var(--transition-slow), transform var(--transition-slow);
+}
+
+.js .reveal.visible {
   opacity: 1;
   transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ---- Utilities ---- */
+.flex-wrap { flex-wrap: wrap; }
+.m-0 { margin: 0; }
+.mt-md { margin-top: var(--space-md); }
+.mt-xl { margin-top: var(--space-xl); }
+.mt-2xl { margin-top: var(--space-2xl); }
+.mt-3xl { margin-top: var(--space-3xl); }
+.mb-sm { margin-bottom: var(--space-sm); }
+.mb-md { margin-bottom: var(--space-md); }
+.mb-lg { margin-bottom: var(--space-lg); }
+.mb-xl { margin-bottom: var(--space-xl); }
+.mb-2xl { margin-bottom: var(--space-2xl); }
+.mx-auto { margin-left: auto; margin-right: auto; }
+.ml-auto { margin-left: auto; }
+.h-fit { height: fit-content; }
+.justify-start { justify-content: flex-start; }
+.max-w-400 { max-width: 400px; }
+.max-w-500 { max-width: 500px; }
+.max-w-600 { max-width: 600px; }
+.max-w-700 { max-width: 700px; }
+.text-muted { color: var(--color-text-muted); }
+
+.section-title--left {
+  text-align: left;
+  margin-bottom: var(--space-lg);
+}
+
+.section-title--left-sm {
+  text-align: left;
+  margin-bottom: var(--space-md);
+}
+
+.section-title--compact {
+  text-align: left;
+  margin-bottom: var(--space-lg);
+  font-size: var(--font-size-xl);
+}
+
+.section-title--plain {
+  text-align: left;
+  margin: 0;
+  font-size: var(--font-size-xl);
 }
 
 /* ---- Print ---- */

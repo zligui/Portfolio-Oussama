@@ -27,6 +27,7 @@ const IntersectionAnimations = (function() {
   const STAGGER_DELAY = 100;
 
   let observers = [];
+  const observedSet = new WeakSet();
 
   /**
    * Initialize all intersection observers
@@ -37,6 +38,15 @@ const IntersectionAnimations = (function() {
       // Immediately show all elements
       document.querySelectorAll(REVEAL_CLASSES.map(c => `.${c}`).join(', '))
         .forEach(el => el.classList.add('visible'));
+
+      // Counters: show final value immediately
+      document.querySelectorAll('[data-counter]').forEach(el => {
+        const target = parseFloat(el.dataset.counter);
+        const prefix = el.dataset.counterPrefix || '';
+        const suffix = el.dataset.counterSuffix || '';
+        const decimals = parseInt(el.dataset.counterDecimals || '0', 10);
+        el.textContent = prefix + target.toFixed(decimals) + suffix;
+      });
       return;
     }
 
@@ -54,14 +64,17 @@ const IntersectionAnimations = (function() {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
           entry.target.classList.add('visible');
+          observedSet.add(entry.target);
           // Unobserve after animation to improve performance
           observer.unobserve(entry.target);
         }
       });
     }, DEFAULT_OPTIONS);
 
-    document.querySelectorAll(REVEAL_CLASSES.map(c => `.${c}`).join(', '))
-      .forEach(el => observer.observe(el));
+    document.querySelectorAll(REVEAL_CLASSES.map(c => `.${c}:not(.visible)`).join(', '))
+      .forEach(el => {
+        if (!observedSet.has(el)) observer.observe(el);
+      });
 
     observers.push(observer);
   }
@@ -92,7 +105,7 @@ const IntersectionAnimations = (function() {
     }, { ...DEFAULT_OPTIONS, rootMargin: '0px 0px -5% 0px' });
 
     document.querySelectorAll('[data-stagger-container]').forEach(el => {
-      observer.observe(el);
+      if (!observedSet.has(el)) observer.observe(el);
     });
 
     observers.push(observer);
@@ -112,7 +125,7 @@ const IntersectionAnimations = (function() {
     }, { ...DEFAULT_OPTIONS, threshold: 0.5 });
 
     document.querySelectorAll('[data-counter]').forEach(el => {
-      observer.observe(el);
+      if (!observedSet.has(el)) observer.observe(el);
     });
 
     observers.push(observer);
@@ -122,6 +135,16 @@ const IntersectionAnimations = (function() {
    * Animate numeric counter
    */
   function animateCounter(element) {
+    // Respect reduced motion: show final value immediately
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const target = parseFloat(element.dataset.counter);
+      const prefix = element.dataset.counterPrefix || '';
+      const suffix = element.dataset.counterSuffix || '';
+      const decimals = parseInt(element.dataset.counterDecimals || '0', 10);
+      element.textContent = prefix + target.toFixed(decimals) + suffix;
+      return;
+    }
+
     const target = parseFloat(element.dataset.counter);
     const duration = parseInt(element.dataset.counterDuration || '2000', 10);
     const decimals = parseInt(element.dataset.counterDecimals || '0', 10);
@@ -181,24 +204,10 @@ const IntersectionAnimations = (function() {
     }, { ...DEFAULT_OPTIONS, threshold: 0.3 });
 
     document.querySelectorAll('[data-progress]').forEach(el => {
-      observer.observe(el);
+      if (!observedSet.has(el)) observer.observe(el);
     });
 
     observers.push(observer);
-  }
-
-  /**
-   * Refresh all observers (useful after dynamic content loading)
-   */
-  function refresh() {
-    observers.forEach(observer => {
-      // Get all observed elements and re-observe
-      // Note: IntersectionObserver doesn't expose observed elements
-      // So we re-initialize
-    });
-    // Re-init would be better handled by destroying and recreating
-    // For now, just re-run init for new elements
-    initNewElements();
   }
 
   /**
@@ -220,12 +229,16 @@ const IntersectionAnimations = (function() {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
           entry.target.classList.add('visible');
+          observedSet.add(entry.target);
           observer.unobserve(entry.target);
         }
       });
     }, DEFAULT_OPTIONS);
 
-    revealElements.forEach(el => observer.observe(el));
+    revealElements.forEach(el => {
+      if (!observedSet.has(el)) observer.observe(el);
+    });
+
     observers.push(observer);
   }
 
@@ -235,12 +248,13 @@ const IntersectionAnimations = (function() {
   function destroy() {
     observers.forEach(observer => observer.disconnect());
     observers = [];
+    observedSet.clear();
   }
 
   // Public API
   return {
     init,
-    refresh,
+    refresh: initNewElements,
     initNewElements,
     destroy,
     animateCounter

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="WireGuard VPN Monitoring — tunnel chiffré sur Microsoft Azure supervisé par Prometheus et Grafana">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#061329"/>
+      <stop offset="0.55" stop-color="#0b1d3a"/>
+      <stop offset="1" stop-color="#10284f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.72" cy="0.38" r="0.55">
+      <stop offset="0" stop-color="#4A9EFF" stop-opacity="0.26"/>
+      <stop offset="0.6" stop-color="#22D3EE" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#4A9EFF" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#4A9EFF"/>
+    </marker>
+    <marker id="arrowC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#22D3EE"/>
+    </marker>
+    <style>
+      .kicker{font:600 18px Consolas,'Courier New',monospace;letter-spacing:2px;fill:#22D3EE}
+      .title{font:700 54px 'Segoe UI',Arial,sans-serif;fill:#E8F3FF;letter-spacing:-1px}
+      .subtitle{font:400 23px 'Segoe UI',Arial,sans-serif;fill:#C7D9F2}
+      .zone{font:600 14px Consolas,'Courier New',monospace;letter-spacing:1.6px}
+      .box-title{font:600 20px 'Segoe UI',Arial,sans-serif;fill:#E8F3FF}
+      .box-sub{font:14px Consolas,'Courier New',monospace;fill:#7FA6D9}
+      .chip{font:600 14px Consolas,'Courier New',monospace;letter-spacing:1px}
+      .foot{font:15px Consolas,'Courier New',monospace;fill:#7FA6D9}
+    </style>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+  <rect width="1200" height="750" fill="url(#glow)"/>
+
+  <!-- Header -->
+  <text x="64" y="76" class="kicker">PROJET 02 · PFE — SUPERVISION &amp; SÉCURITÉ RÉSEAU</text>
+  <rect x="958" y="46" width="178" height="40" rx="20" fill="#4A9EFF" fill-opacity="0.12" stroke="#4A9EFF" stroke-opacity="0.55" stroke-width="1.5"/>
+  <circle cx="982" cy="66" r="5" fill="#4A9EFF"/>
+  <text x="998" y="71" class="chip" fill="#4A9EFF">MICROSOFT AZURE</text>
+  <text x="62" y="148" class="title">WireGuard VPN Monitoring</text>
+  <text x="64" y="188" class="subtitle">Tunnel chiffré sur Azure, supervisé par Prometheus &amp; Grafana</text>
+
+  <!-- Clients zone -->
+  <rect x="64" y="252" width="240" height="398" rx="18" fill="#4A9EFF" fill-opacity="0.04" stroke="#2A4F86" stroke-width="1.5" stroke-dasharray="8 8"/>
+  <text x="84" y="286" class="zone" fill="#7FA6D9">CLIENTS NOMADES</text>
+
+  <rect x="84" y="310" width="200" height="72" rx="12" fill="#0F2547" stroke="#4A9EFF" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="100" y="341" class="box-title" font-size="18">Postes distants</text>
+  <text x="100" y="364" class="box-sub">Windows · macOS · Linux</text>
+
+  <rect x="84" y="402" width="200" height="72" rx="12" fill="#0F2547" stroke="#4A9EFF" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="100" y="433" class="box-title" font-size="18">Mobilité</text>
+  <text x="100" y="456" class="box-sub">Smartphones · tablettes</text>
+
+  <rect x="84" y="494" width="200" height="72" rx="12" fill="#0F2547" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="100" y="525" class="box-title" font-size="18">WireGuard Config</text>
+  <text x="100" y="548" class="box-sub">PrivateKey · Endpoint</text>
+
+  <rect x="84" y="582" width="200" height="44" rx="10" fill="#22D3EE" fill-opacity="0.08" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="184" y="610" text-anchor="middle" class="box-sub" fill="#22D3EE">AllowedIPs · Keepalive</text>
+
+  <!-- Tunnel -->
+  <line x1="304" y1="446" x2="644" y2="446" stroke="#22D3EE" stroke-width="4" stroke-dasharray="16 10" opacity="0.8" marker-end="url(#arrowC)" marker-start="url(#arrowC)"/>
+  <rect x="352" y="376" width="248" height="42" rx="21" fill="#061329" stroke="#22D3EE" stroke-opacity="0.6" stroke-width="1.5"/>
+  <circle cx="376" cy="397" r="5" fill="#22D3EE"/>
+  <text x="392" y="402" class="chip" fill="#22D3EE">TUNNEL UDP/51820 · CHIFFRÉ</text>
+
+  <!-- Azure zone -->
+  <rect x="650" y="252" width="486" height="398" rx="20" fill="#4A9EFF" fill-opacity="0.045" stroke="#4A9EFF" stroke-opacity="0.5" stroke-width="1.5" stroke-dasharray="8 8"/>
+  <text x="672" y="286" class="zone" fill="#4A9EFF">MICROSOFT AZURE</text>
+
+  <rect x="672" y="306" width="210" height="98" rx="14" fill="#2DD4A8" fill-opacity="0.08" stroke="#2DD4A8" stroke-opacity="0.65" stroke-width="1.5"/>
+  <text x="690" y="342" class="box-title">WireGuard VPN</text>
+  <text x="690" y="366" class="box-sub">Conteneur Docker</text>
+  <text x="690" y="386" class="box-sub">UDP/51820</text>
+
+  <rect x="904" y="306" width="210" height="98" rx="14" fill="#0F2547" stroke="#4A9EFF" stroke-opacity="0.65" stroke-width="1.5"/>
+  <text x="922" y="342" class="box-title">Metrics Exporter</text>
+  <text x="922" y="366" class="box-sub">/metrics</text>
+  <text x="922" y="386" class="box-sub">Peers · handshakes</text>
+
+  <rect x="672" y="440" width="210" height="90" rx="14" fill="#0F2547" stroke="#F5B84B" stroke-opacity="0.65" stroke-width="1.5"/>
+  <text x="690" y="476" class="box-title">Prometheus</text>
+  <text x="690" y="500" class="box-sub">Collecte &amp; stockage</text>
+
+  <rect x="904" y="440" width="210" height="90" rx="14" fill="#0F2547" stroke="#22D3EE" stroke-opacity="0.65" stroke-width="1.5"/>
+  <text x="922" y="476" class="box-title">Grafana</text>
+  <text x="922" y="500" class="box-sub">Dashboards · alerting</text>
+
+  <!-- Arrows inside Azure -->
+  <line x1="882" y1="355" x2="898" y2="355" stroke="#4A9EFF" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="777" y1="404" x2="777" y2="434" stroke="#F5B84B" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M1009 404 V422 H882 V434" fill="none" stroke="#4A9EFF" stroke-width="2.2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <line x1="882" y1="485" x2="898" y2="485" stroke="#22D3EE" stroke-width="2.5" marker-end="url(#arrowC)"/>
+
+  <!-- Footer strip -->
+  <line x1="64" y1="686" x2="1136" y2="686" stroke="#17335C" stroke-width="1.5"/>
+  <text x="64" y="720" class="foot">WireGuard · Microsoft Azure · Docker · Prometheus · Grafana</text>
+  <text x="1136" y="720" text-anchor="end" class="foot" fill="#4A9EFF">Oussama Zligui · Portfolio</text>
+</svg>

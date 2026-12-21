@@ -3,8 +3,14 @@
  * Core functionality: navigation, mobile menu, smooth scroll, header effects
  */
 
+// Mark document as JS-enabled so scroll-reveal CSS works
+document.documentElement.classList.add('js');
+
 const App = (function() {
   'use strict';
+
+  const MOBILE_BREAKPOINT = 1099;
+  const prefersReducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // DOM Elements
   let header = null;
@@ -14,7 +20,6 @@ const App = (function() {
 
   // State
   let isMenuOpen = false;
-  let lastScrollY = 0;
   let ticking = false;
 
   /**
@@ -26,7 +31,7 @@ const App = (function() {
     handleHeaderScroll();
     initSmoothScroll();
     initSkipLink();
-    initActiveNavHighlight();
+    updateToggleLabel();
   }
 
   /**
@@ -72,6 +77,21 @@ const App = (function() {
     // Header scroll effect
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('resize', debounce(handleResize, 150));
+
+    // Keep the menu button label in sync with the active language
+    window.addEventListener('languageChanged', updateToggleLabel);
+  }
+
+  /**
+   * Update the mobile menu button aria-label for open/close state
+   */
+  function updateToggleLabel() {
+    if (!navToggle) return;
+    const content = window.LanguageManager?.getContent?.();
+    const label = isMenuOpen
+      ? content?.nav?.closeMenu
+      : content?.nav?.openMenu;
+    if (label) navToggle.setAttribute('aria-label', label);
   }
 
   /**
@@ -81,7 +101,8 @@ const App = (function() {
     isMenuOpen = !isMenuOpen;
     navToggle.classList.toggle('active', isMenuOpen);
     nav.classList.toggle('open', isMenuOpen);
-    navToggle.setAttribute('aria-expanded', isMenuOpen);
+    navToggle.setAttribute('aria-expanded', String(isMenuOpen));
+    updateToggleLabel();
 
     // Prevent body scroll when menu is open
     document.body.style.overflow = isMenuOpen ? 'hidden' : '';
@@ -99,9 +120,10 @@ const App = (function() {
   function closeMobileMenu() {
     if (!isMenuOpen) return;
     isMenuOpen = false;
-    navToggle.classList.remove('active');
-    nav.classList.remove('open');
-    navToggle.setAttribute('aria-expanded', 'false');
+    navToggle?.classList.remove('active');
+    nav?.classList.remove('open');
+    navToggle?.setAttribute('aria-expanded', 'false');
+    updateToggleLabel();
     document.body.style.overflow = '';
   }
 
@@ -110,15 +132,13 @@ const App = (function() {
    */
   function handleHeaderScroll() {
     if (!header) return;
-    const scrollY = window.scrollY;
-    header.classList.toggle('scrolled', scrollY > 20);
+    header.classList.toggle('scrolled', window.scrollY > 20);
   }
 
   /**
    * Scroll handler with requestAnimationFrame
    */
   function onScroll() {
-    lastScrollY = window.scrollY;
     if (!ticking) {
       window.requestAnimationFrame(() => {
         handleHeaderScroll();
@@ -132,35 +152,41 @@ const App = (function() {
    * Handle window resize
    */
   function handleResize() {
-    // Close mobile menu on resize to desktop
-    if (window.innerWidth > 768 && isMenuOpen) {
+    // Close mobile menu when switching to desktop layout
+    if (window.innerWidth > MOBILE_BREAKPOINT && isMenuOpen) {
       closeMobileMenu();
     }
   }
 
   /**
-   * Initialize smooth scroll for anchor links
+   * Initialize smooth scroll for in-page anchor links
    */
   function initSmoothScroll() {
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
       anchor.addEventListener('click', function(e) {
         const href = this.getAttribute('href');
-        if (href === '#' || href === '#0') return;
+        if (!href || href === '#' || href === '#0') return;
 
-        const target = document.querySelector(href);
-        if (target) {
-          e.preventDefault();
-          const headerHeight = header?.offsetHeight || 72;
-          const targetPosition = target.getBoundingClientRect().top + window.scrollY - headerHeight;
+        const target = document.getElementById(href.slice(1));
+        if (!target) return;
 
-          window.scrollTo({
-            top: targetPosition,
-            behavior: 'smooth'
-          });
+        e.preventDefault();
 
-          // Update URL without scrolling
-          history.pushState(null, '', href);
+        if (href === '#top') {
+          window.scrollTo({ top: 0, behavior: prefersReducedMotion() ? 'auto' : 'smooth' });
+          return;
         }
+
+        const headerHeight = header?.offsetHeight || 72;
+        const targetPosition = target.getBoundingClientRect().top + window.scrollY - headerHeight;
+
+        window.scrollTo({
+          top: targetPosition,
+          behavior: prefersReducedMotion() ? 'auto' : 'smooth'
+        });
+
+        // Update URL without jumping
+        history.pushState(null, '', href);
       });
     });
   }
@@ -170,51 +196,14 @@ const App = (function() {
    */
   function initSkipLink() {
     const skipLink = document.querySelector('.skip-link');
-    if (skipLink) {
-      skipLink.addEventListener('click', function(e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-          target.focus({ preventScroll: true });
-          target.scrollIntoView({ behavior: 'smooth' });
-        }
-      });
-    }
-  }
+    if (!skipLink) return;
 
-  /**
-   * Highlight active nav link based on scroll position
-   */
-  function initActiveNavHighlight() {
-    const sections = document.querySelectorAll('section[id]');
-    if (!sections.length) return;
-
-    const observerOptions = {
-      rootMargin: '-50% 0px -50% 0px',
-      threshold: 0
-    };
-
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          const id = entry.target.getAttribute('id');
-          updateActiveNavLink(id);
-        }
-      });
-    }, observerOptions);
-
-    sections.forEach(section => observer.observe(section));
-  }
-
-  /**
-   * Update active nav link
-   */
-  function updateActiveNavLink(activeId) {
-    navLinks.forEach(link => {
-      const href = link.getAttribute('href');
-      const isActive = href === `#${activeId}`;
-      link.classList.toggle('active', isActive);
-      link.setAttribute('aria-current', isActive ? 'page' : 'false');
+    skipLink.addEventListener('click', function(e) {
+      const target = document.getElementById(this.getAttribute('href').slice(1));
+      if (!target) return;
+      e.preventDefault();
+      target.focus({ preventScroll: true });
+      target.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth' });
     });
   }
 

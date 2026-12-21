@@ -1,39 +1,48 @@
 /* ========================================
-   DESIGN TOKENS — Single Source of Truth
+   DESIGN TOKENS — Cyber Blueprint
+   Single Source of Truth
    ======================================== */
 
 :root {
   /* ---- Colors ---- */
-  --color-bg: #0a0f1a;
-  --color-bg-secondary: #0d1320;
-  --color-surface: #111827;
-  --color-surface-elevated: #1e293b;
-  --color-surface-hover: #253145;
+  --color-bg: #061329;
+  --color-bg-secondary: #0b1d3a;
+  --color-surface: #0f2547;
+  --color-surface-elevated: #14305a;
+  --color-surface-hover: #1a3b6d;
 
-  --color-primary: #00d4ff;
-  --color-primary-dim: #00b8e0;
-  --color-primary-soft: rgba(0, 212, 255, 0.12);
+  --color-primary: #4a9eff;
+  --color-primary-dim: #3b8af0;
+  --color-primary-strong: #1e5fba;
+  --color-primary-soft: rgba(74, 158, 255, 0.12);
+  --color-primary-border: rgba(74, 158, 255, 0.32);
 
-  --color-success: #00ff88;
-  --color-success-soft: rgba(0, 255, 136, 0.12);
+  --color-accent: #22d3ee;
+  --color-accent-soft: rgba(34, 211, 238, 0.12);
 
-  --color-warning: #ffb800;
-  --color-warning-soft: rgba(255, 184, 0, 0.12);
+  --color-success: #2dd4a8;
+  --color-success-soft: rgba(45, 212, 168, 0.12);
 
-  --color-error: #ff3366;
-  --color-error-soft: rgba(255, 51, 102, 0.12);
+  --color-warning: #f5b84b;
+  --color-warning-soft: rgba(245, 184, 75, 0.12);
 
-  --color-text: #f1f5f9;
-  --color-text-muted: #94a3b8;
-  --color-text-dim: #64748b;
+  --color-error: #f87171;
+  --color-error-soft: rgba(248, 113, 113, 0.12);
 
-  --color-border: #334155;
-  --color-border-light: #475569;
+  --color-text: #e8f3ff;
+  --color-text-muted: #c7d9f2;
+  --color-text-dim: #7fa6d9;
+
+  --color-border: #17335c;
+  --color-border-light: #2a4f86;
   --color-border-focus: var(--color-primary);
 
+  --color-header-bg: rgba(6, 19, 41, 0.82);
+  --color-header-bg-scrolled: rgba(6, 19, 41, 0.96);
+
   /* ---- Typography ---- */
-  --font-heading: 'Space Grotesk', system-ui, -apple-system, sans-serif;
-  --font-mono: 'JetBrains Mono', 'Fira Code', ui-monospace, monospace;
+  --font-heading: 'Space Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', ui-monospace, 'Cascadia Code', Consolas, monospace;
   --font-body: var(--font-heading);
 
   --font-size-xs: 0.75rem;    /* 12px */
@@ -80,10 +89,10 @@
   --radius-full: 9999px;
 
   /* ---- Transitions ---- */
-  --transition-fast: 120ms ease;
-  --transition-base: 200ms ease;
-  --transition-slow: 350ms ease;
-  --transition-slower: 500ms ease;
+  --transition-fast: 120ms;
+  --transition-base: 200ms;
+  --transition-slow: 350ms;
+  --transition-slower: 500ms;
 
   /* ---- Layout ---- */
   --container-max: 1200px;
@@ -92,12 +101,16 @@
   --header-height-mobile: 64px;
 
   /* ---- Shadows ---- */
-  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
-  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.35);
-  --shadow-lg: 0 12px 28px rgba(0, 0, 0, 0.4);
-  --shadow-xl: 0 20px 40px rgba(0, 0, 0, 0.45);
-  --shadow-glow: 0 0 32px rgba(0, 212, 255, 0.18);
-  --shadow-glow-success: 0 0 32px rgba(0, 255, 136, 0.18);
+  --shadow-sm: 0 1px 2px rgba(2, 8, 20, 0.4);
+  --shadow-md: 0 6px 18px rgba(2, 8, 20, 0.45);
+  --shadow-lg: 0 14px 34px rgba(2, 8, 20, 0.55);
+  --shadow-xl: 0 24px 60px rgba(2, 8, 20, 0.6);
+  --shadow-glow: 0 0 28px rgba(74, 158, 255, 0.28);
+  --shadow-glow-accent: 0 0 28px rgba(34, 211, 238, 0.25);
+
+  /* ---- Gradients ---- */
+  --gradient-primary: linear-gradient(135deg, var(--color-primary) 0%, var(--color-accent) 100%);
+  --gradient-brand: linear-gradient(135deg, #4a9eff 0%, #1e5fba 100%);
 
   /* ---- Z-Index ---- */
   --z-dropdown: 100;
@@ -112,6 +125,7 @@
   --bp-sm: 640px;
   --bp-md: 768px;
   --bp-lg: 1024px;
+  --bp-nav: 1100px;
   --bp-xl: 1280px;
   --bp-2xl: 1536px;
 }
@@ -134,14 +148,14 @@
 
 /* ---- Selection ---- */
 ::selection {
-  background: var(--color-primary-soft);
-  color: var(--color-text);
+  background: rgba(74, 158, 255, 0.35);
+  color: #ffffff;
 }
 
 /* ---- Scrollbar ---- */
 * {
   scrollbar-width: thin;
-  scrollbar-color: var(--color-border) var(--color-bg);
+  scrollbar-color: var(--color-border-light) var(--color-bg);
 }
 
 ::-webkit-scrollbar {
@@ -154,10 +168,10 @@
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--color-border);
+  background: var(--color-border-light);
   border-radius: var(--radius-full);
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--color-border-light);
+  background: var(--color-primary-strong);
 }

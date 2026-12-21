@@ -21,6 +21,16 @@ const ContactPage = (function() {
   }
 
   /**
+   * Escape HTML to prevent XSS
+   */
+  function escapeHtml(text) {
+    if (!text) return '';
+    const div = document.createElement('div');
+    div.textContent = text;
+    return div.innerHTML;
+  }
+
+  /**
    * Render contact methods
    */
   function renderContactMethods() {
@@ -31,27 +41,16 @@ const ContactPage = (function() {
 
     container.innerHTML = methods.map((method, index) => `
       <div class="contact-method reveal" style="animation-delay: ${index * 100}ms" role="listitem">
-        <div class="contact-method-icon" aria-hidden="true">${method.icon}</div>
+        <div class="contact-method-icon">${Icons.render(method.icon)}</div>
         <div class="contact-method-details">
           <span class="contact-method-label" data-i18n="contact.methods.${index}.label">${escapeHtml(method.label)}</span>
-          ${method.href ? `
-            <a href="${escapeHtml(method.href)}" class="contact-method-value" data-i18n="contact.methods.${index}.value">${escapeHtml(method.value)}</a>
-          ` : `
-            <span class="contact-method-value" data-i18n="contact.methods.${index}.value">${escapeHtml(method.value)}</span>
-          `}
+          ${method.href
+            ? `<a href="${escapeHtml(method.href)}" class="contact-method-value" data-i18n="contact.methods.${index}.value">${escapeHtml(method.value)}</a>`
+            : `<span class="contact-method-value" data-i18n="contact.methods.${index}.value">${escapeHtml(method.value)}</span>`
+          }
         </div>
       </div>
     `).join('');
-  }
-
-  /**
-   * Escape HTML to prevent XSS
-   */
-  function escapeHtml(text) {
-    if (!text) return '';
-    const div = document.createElement('div');
-    div.textContent = text;
-    return div.innerHTML;
   }
 
   // Listen for language changes

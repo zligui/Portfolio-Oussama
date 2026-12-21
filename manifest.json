@@ -1,36 +1,56 @@
 {
   "name": "Oussama Zligui Portfolio",
   "short_name": "Oussama Zligui",
-  "description": "Portfolio professionnel d'Oussama Zligui — Technicien Spécialisé en Infrastructure Digitale, spécialisé en réseaux, systèmes et cybersécurité.",
-  "start_url": "/",
+  "description": "Portfolio professionnel d'Oussama Zligui — Technicien Spécialisé en Infrastructure Digitale, spécialisé en réseaux, systèmes et cybersécurité. Basé à Marrakech, Maroc.",
+  "start_url": "./",
   "display": "standalone",
-  "background_color": "#0a0f1a",
-  "theme_color": "#00d4ff",
+  "background_color": "#061329",
+  "theme_color": "#4a9eff",
   "orientation": "portrait-primary",
+  "lang": "fr",
+  "dir": "ltr",
   "icons": [
     {
-      "src": "/assets/images/favicon.svg",
+      "src": "./assets/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/images/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./assets/images/favicon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
   ],
-  "categories": ["portfolio", "technology", "education"],
   "screenshots": [],
+  "categories": ["portfolio", "technology", "education"],
   "shortcuts": [
     {
       "name": "Projets",
       "short_name": "Projets",
       "description": "Voir mes projets",
-      "url": "/projects/",
-      "icons": [{ "src": "/assets/images/favicon.svg", "sizes": "192x192" }]
+      "url": "./projects/",
+      "icons": [{ "src": "./assets/images/icon-192.png", "sizes": "192x192" }]
     },
     {
       "name": "Contact",
       "short_name": "Contact",
       "description": "Me contacter",
-      "url": "/contact.html",
-      "icons": [{ "src": "/assets/images/favicon.svg", "sizes": "192x192" }]
+      "url": "./contact.html",
+      "icons": [{ "src": "./assets/images/icon-192.png", "sizes": "192x192" }]
     }
   ]
 }
