@@ -261,14 +261,6 @@ Toutes les données textuelles sont dans les fichiers JSON — pas de HTML à mo
 
 ---
 
-## 📄 Licence
-
-[MIT License](LICENSE)
-
-© 2026 Oussama Zligui. Code source sous licence MIT. Le contenu (informations personnelles, détails de projet) reste la propriété de l'auteur.
-
----
-
 ## 🤝 Contact
 
 - **Email** : zliguioussama@gmail.com
